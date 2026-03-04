@@ -1,0 +1,276 @@
+what,kind,bundleId,bundleVersion,description,time
+started,bundle,com.architexa.diagrams.generate,2.0.2.201101031412,"com.architexa.diagrams.generate",1381583348597
+started,bundle,com.architexa.diagrams.jdt,2.0.2.201101031412,"com.architexa.diagrams.jdt",1381583348597
+started,bundle,com.architexa.diagrams.relo,2.0.2.201101031412,"com.architexa.diagrams.relo",1381583348599
+started,bundle,com.architexa.external.eclipse,2.0.2.201101031412,"com.architexa.external.eclipse",1381583348599
+started,bundle,com.architexa.external.eclipse.gef,2.0.2.201101031412,"com.architexa.external.eclipse.gef",1381583348599
+started,bundle,com.architexa.intro,2.0.2.201101031412,"com.architexa.intro",1381583348749
+started,bundle,com.architexa.store,2.0.2.201101031412,"com.architexa.store",1381583348769
+started,bundle,org.eclipse.jem,2.0.402.v201106132000,"org.eclipse.jem",1381583348770
+started,bundle,org.eclipse.jem.workbench,2.0.301.v201104271300,"org.eclipse.jem.workbench",1381583348770
+started,bundle,org.eclipse.jst.common.frameworks,1.1.404.v201103311600,"org.eclipse.jst.common.frameworks",1381583348771
+started,bundle,org.eclipse.jst.j2ee,1.1.406.v201110130300,"org.eclipse.jst.j2ee",1381583348773
+started,bundle,org.eclipse.jst.j2ee.core,1.2.7.v201110060300,"org.eclipse.jst.j2ee.core",1381583348774
+started,bundle,org.eclipse.jst.j2ee.web,1.1.405.v201110130300,"org.eclipse.jst.j2ee.web",1381583348775
+started,bundle,org.eclipse.wb.core,1.5.0.r36x201206111201,"org.eclipse.wb.core",1381583348814
+started,bundle,org.eclipse.wb.core.lib,1.5.0.r36x201206111201,"org.eclipse.wb.core.lib",1381583348816
+started,bundle,org.eclipse.wb.discovery.core,1.5.0.r36x201206111213,"org.eclipse.wb.discovery.core",1381583348817
+started,bundle,org.eclipse.wst.common.emfworkbench.integration,1.2.4.v201106210700,"org.eclipse.wst.common.emfworkbench.integration",1381583348819
+started,bundle,org.eclipse.wst.common.frameworks,1.2.1.v201107271600,"org.eclipse.wst.common.frameworks",1381583348820
+started,bundle,org.eclipse.wst.common.modulecore,1.2.7.v201110060300,"org.eclipse.wst.common.modulecore",1381583348821
+started,bundle,org.eclipse.wst.server.core,1.1.208.v20111005_1734,"org.eclipse.wst.server.core",1381583348823
+started,bundle,org.eclipse.wst.server.ui,1.1.209.v20111005_1716,"org.eclipse.wst.server.ui",1381583348824
+started,bundle,org.eclipse.wst.validation,1.2.204.v201109220700,"org.eclipse.wst.validation",1381583348825
+started,bundle,org.eclipse.wst.web,1.1.403.v201103081400,"org.eclipse.wst.web",1381583348826
+started,bundle,org.eclipse.wst.xml.core,1.1.505.v201109271810,"org.eclipse.wst.xml.core",1381583348828
+started,bundle,com.google.appengine.eclipse.core,3.1.3.v201212122040-rel-r36,"com.google.appengine.eclipse.core",1381583348829
+started,bundle,com.google.gdt.eclipse.appengine.rpc,3.1.3.v201212122040-rel-r36,"com.google.gdt.eclipse.appengine.rpc",1381583348829
+started,bundle,com.google.gdt.eclipse.core,3.1.3.v201212122040-rel-r36,"com.google.gdt.eclipse.core",1381583348830
+started,bundle,com.google.gdt.eclipse.login,3.1.3.v201212122040-rel-r36,"com.google.gdt.eclipse.login",1381583348831
+started,bundle,com.google.gdt.eclipse.managedapis,3.1.3.v201212122040-rel-r36,"com.google.gdt.eclipse.managedapis",1381583348832
+started,bundle,com.google.gdt.eclipse.platform.e36,3.1.3.v201212122040-rel-r36,"com.google.gdt.eclipse.platform.e36",1381583348833
+started,bundle,com.google.gdt.eclipse.suite.ext,3.1.3.v201212122040-rel-r36,"com.google.gdt.eclipse.suite.ext",1381583348833
+started,bundle,com.google.gwt.eclipse.core,3.1.3.v201212122040-rel-r36,"com.google.gwt.eclipse.core",1381583348834
+started,bundle,org.eclipse.jst.server.core,1.2.102.v20110309,"org.eclipse.jst.server.core",1381583348835
+started,bundle,org.eclipse.mylyn.commons.core,3.7.1.v20120425-0100,"org.eclipse.mylyn.commons.core",1381583348887
+started,bundle,org.eclipse.mylyn.commons.ui,3.7.1.v20120425-0100,"org.eclipse.mylyn.commons.ui",1381583348906
+os,sysinfo,,,"win32",1381583348911
+arch,sysinfo,,,"x86_64",1381583348911
+ws,sysinfo,,,"win32",1381583348911
+locale,sysinfo,,,"en_US",1381583348911
+processors,sysinfo,,,"4",1381583348911
+java.runtime.name,sysinfo,,,"Java(TM) SE Runtime Environment",1381583348911
+java.runtime.version,sysinfo,,,"1.7.0_25-b16",1381583348911
+java.specification.name,sysinfo,,,"Java Platform API Specification",1381583348911
+java.specification.vendor,sysinfo,,,"Oracle Corporation",1381583348911
+java.specification.version,sysinfo,,,"1.7",1381583348911
+java.vendor,sysinfo,,,"Oracle Corporation",1381583348911
+java.version,sysinfo,,,"1.7.0_25",1381583348911
+java.vm.info,sysinfo,,,"mixed mode",1381583348911
+java.vm.name,sysinfo,,,"Java HotSpot(TM) 64-Bit Server VM",1381583348911
+java.vm.specification.name,sysinfo,,,"Java Virtual Machine Specification",1381583348911
+java.vm.specification.vendor,sysinfo,,,"Oracle Corporation",1381583348911
+java.vm.specification.version,sysinfo,,,"1.7",1381583348911
+java.vm.vendor,sysinfo,,,"Oracle Corporation",1381583348911
+java.vm.version,sysinfo,,,"23.25-b01",1381583348911
+started,bundle,com.google.gdt.eclipse.designer,2.6.0.r36x201206111227,"com.google.gdt.eclipse.designer",1381583350914
+started,bundle,org.eclipse.jdt.apt.core,3.3.402.R36_v20110120-1000,"org.eclipse.jdt.apt.core",1381583351003
+started,bundle,org.eclipse.jdt.apt.pluggable.core,1.0.301.R36_v20100727-0110,"org.eclipse.jdt.apt.pluggable.core",1381583351010
+started,bundle,org.eclipse.core.variables,3.2.400.v20100505,"org.eclipse.core.variables",1381583351125
+activated,view,org.eclipse.jdt.ui,3.6.2.r362_v20110203,"org.eclipse.jdt.ui.PackageExplorer",1381583352500
+started,bundle,org.eclipse.wst.ws.service.policy.ui,1.0.203.v201109140236,"org.eclipse.wst.ws.service.policy.ui",1381583352737
+started,bundle,org.eclipse.wst.ws.service.policy,1.0.204.v201011011834,"org.eclipse.wst.ws.service.policy",1381583352739
+started,bundle,org.eclipse.wst.command.env,1.0.409.v201004211805,"org.eclipse.wst.command.env",1381583352755
+started,bundle,org.eclipse.wst.ws,1.1.203.v201004211805,"org.eclipse.wst.ws",1381583352766
+started,bundle,org.eclipse.wb.discovery.ui,1.5.0.r36x201206111213,"org.eclipse.wb.discovery.ui",1381583353441
+started,bundle,com.google.gdt.eclipse.designer.hosted,2.6.0.r36x201206111222,"com.google.gdt.eclipse.designer.hosted",1381583353494
+started,bundle,com.google.gdt.eclipse.designer.UiBinder,2.6.0.r36x201206111227,"com.google.gdt.eclipse.designer.UiBinder",1381583353551
+started,bundle,org.eclipse.debug.ui,3.6.3.v20101201_r362,"org.eclipse.debug.ui",1381583355220
+started,bundle,org.eclipse.jdt.debug,3.6.1.v20100715_r361,"org.eclipse.jdt.debug",1381583355552
+started,bundle,org.eclipse.jst.jee.ui,1.0.304.v201101272100,"org.eclipse.jst.jee.ui",1381583356323
+started,bundle,org.eclipse.jst.jee,1.0.303.v201103311600,"org.eclipse.jst.jee",1381583356342
+started,bundle,org.eclipse.jst.server.generic.core,1.0.606.v20100512,"org.eclipse.jst.server.generic.core",1381583356506
+started,bundle,org.eclipse.jst.server.preview.adapter,1.1.100.v20100308,"org.eclipse.jst.server.preview.adapter",1381583356509
+executed,command,org.eclipse.wst.server.ui,1.1.209.v20111005_1716,"org.eclipse.wst.server.launchShortcut.run",1381583357228
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1381583358694
+started,bundle,org.eclipse.jst.server.tomcat.ui,1.1.200.v20100418,"org.eclipse.jst.server.tomcat.ui",1381583359314
+started,bundle,org.eclipse.jdt.debug.ui,3.5.2.v20100928a_r362,"org.eclipse.jdt.debug.ui",1381583359542
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1381583360097
+started,bundle,org.eclipse.ui.browser,3.3.1.r36_20101216,"org.eclipse.ui.browser",1381583361741
+opened,editor,org.eclipse.ui.browser,3.3.1.r36_20101216,"org.eclipse.ui.browser.editor",1381583362439
+activated,editor,org.eclipse.ui.browser,3.3.1.r36_20101216,"org.eclipse.ui.browser.editor",1381583362502
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1381583365114
+error,log,,,"Resource is out of sync with the file system: '/ArabicAnalyzerServer/WebContent/WEB-INF/MorphFiles/Names_Moshtaka.xls'.",1381583367278
+started,bundle,org.eclipse.wst.jsdt.core,1.1.8.v201109150205,"org.eclipse.wst.jsdt.core",1381583367494
+started,bundle,org.eclipse.wst.dtd.core,1.1.402.v201109061850,"org.eclipse.wst.dtd.core",1381583393336
+started,bundle,org.eclipse.wst.sse.ui,1.2.5.v201108191505,"org.eclipse.wst.sse.ui",1381583393344
+started,bundle,org.eclipse.wst.html.ui,1.0.505.v201106160200,"org.eclipse.wst.html.ui",1381583393346
+started,bundle,org.eclipse.wst.sse.core,1.1.506.v201110201853,"org.eclipse.wst.sse.core",1381583393394
+started,bundle,org.eclipse.jst.jsf.common,1.2.2.v201101211220,"org.eclipse.jst.jsf.common",1381583393415
+started,bundle,org.eclipse.jst.jsf.core,1.3.3.v201102021253,"org.eclipse.jst.jsf.core",1381583393421
+started,bundle,org.eclipse.jst.jsp.core,1.2.308.v201109202150,"org.eclipse.jst.jsp.core",1381583393478
+started,bundle,org.eclipse.wst.wsdl.validation,1.1.501.v201004201506,"org.eclipse.wst.wsdl.validation",1381583393526
+started,bundle,org.eclipse.wst.xsd.core,1.1.503.v201011121919,"org.eclipse.wst.xsd.core",1381583393531
+started,bundle,org.eclipse.wst.xsl.core,1.1.0.v201004290328,"org.eclipse.wst.xsl.core",1381583393625
+error,log,,,"Resource is out of sync with the file system: '/ArabicAnalyzerServer/WebContent/WEB-INF/MorphFiles/Names_Moshtaka.xls'.",1381583407363
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1381583484269
+activated,editor,org.eclipse.jdt.ui,3.6.2.r362_v20110203,"org.eclipse.jdt.ui.CompilationUnitEditor",1381583485384
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1381583487274
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1381583489855
+opened,editor,org.eclipse.jdt.ui,3.6.2.r362_v20110203,"org.eclipse.jdt.ui.CompilationUnitEditor",1381583490173
+activated,editor,org.eclipse.jdt.ui,3.6.2.r362_v20110203,"org.eclipse.jdt.ui.CompilationUnitEditor",1381583490273
+executed,command,org.eclipse.ui.ide,3.6.2.M20101201-0800,"org.eclipse.ui.navigate.openResource",1381583490312
+started,bundle,com.google.gdt.eclipse.suite,3.1.3.v201212122040-rel-r36,"com.google.gdt.eclipse.suite",1381583490410
+error,log,,,"Core exception while retrieving the content description",1381583492411
+error,log,,,"Core exception while retrieving the content description",1381583492413
+error,log,,,"Core exception while retrieving the content description",1381583492416
+error,log,,,"Core exception while retrieving the content description",1381583492417
+error,log,,,"Core exception while retrieving the content description",1381583492423
+error,log,,,"Core exception while retrieving the content description",1381583492427
+error,log,,,"Core exception while retrieving the content description",1381583492429
+error,log,,,"Core exception while retrieving the content description",1381583492431
+error,log,,,"Core exception while retrieving the content description",1381583492436
+error,log,,,"Core exception while retrieving the content description",1381583492438
+error,log,,,"Core exception while retrieving the content description",1381583492442
+error,log,,,"Core exception while retrieving the content description",1381583492444
+error,log,,,"Core exception while retrieving the content description",1381583492448
+error,log,,,"Core exception while retrieving the content description",1381583492450
+error,log,,,"Core exception while retrieving the content description",1381583492452
+error,log,,,"Core exception while retrieving the content description",1381583492454
+opened,view,org.eclipse.ui.ide,3.6.2.M20101201-0800,"org.eclipse.ui.views.ProblemView",1381583493747
+activated,view,org.eclipse.jdt.ui,3.6.2.r362_v20110203,"org.eclipse.jdt.ui.PackageExplorer",1381583494682
+activated,editor,org.eclipse.jdt.ui,3.6.2.r362_v20110203,"org.eclipse.jdt.ui.CompilationUnitEditor",1381583494863
+activated,editor,org.eclipse.jdt.ui,3.6.2.r362_v20110203,"org.eclipse.jdt.ui.CompilationUnitEditor",1381583496719
+closed,editor,org.eclipse.jdt.ui,3.6.2.r362_v20110203,"org.eclipse.jdt.ui.CompilationUnitEditor",1381583496729
+closed,editor,org.eclipse.ui.browser,3.3.1.r36_20101216,"org.eclipse.ui.browser.editor",1381583497691
+activated,view,org.eclipse.jdt.ui,3.6.2.r362_v20110203,"org.eclipse.jdt.ui.PackageExplorer",1381583499119
+closed,editor,org.eclipse.jdt.ui,3.6.2.r362_v20110203,"org.eclipse.jdt.ui.CompilationUnitEditor",1381583499121
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.file.refresh",1381583501087
+opened,editor,org.eclipse.jdt.ui,3.6.2.r362_v20110203,"org.eclipse.jdt.ui.CompilationUnitEditor",1381583502781
+activated,editor,org.eclipse.jdt.ui,3.6.2.r362_v20110203,"org.eclipse.jdt.ui.CompilationUnitEditor",1381583503008
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1381583506459
+executed,command,org.eclipse.jdt.ui,3.6.2.r362_v20110203,"org.eclipse.jdt.ui.edit.text.java.show.outline",1381583506580
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1381583512292
+activated,view,org.eclipse.ui.console,3.5.0.v20100526,"org.eclipse.ui.console.ConsoleView",1381583512316
+activated,editor,org.eclipse.jdt.ui,3.6.2.r362_v20110203,"org.eclipse.jdt.ui.CompilationUnitEditor",1381583513205
+executed,command,org.eclipse.ui.workbench.texteditor,3.6.1.r361_v20100714-0800,"org.eclipse.ui.edit.text.select.lineEnd",1381583536845
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.file.save",1381583539443
+activated,view,org.eclipse.ui.console,3.5.0.v20100526,"org.eclipse.ui.console.ConsoleView",1381583543998
+activated,editor,org.eclipse.jdt.ui,3.6.2.r362_v20110203,"org.eclipse.jdt.ui.CompilationUnitEditor",1381583545602
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1381583549211
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1381583550122
+activated,view,org.eclipse.jdt.ui,3.6.2.r362_v20110203,"org.eclipse.jdt.ui.PackageExplorer",1381583957186
+started,bundle,org.eclipse.jst.j2ee.ui,1.1.404.v201101122300,"org.eclipse.jst.j2ee.ui",1381583957624
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1381583961369
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1381583962334
+executed,command,org.eclipse.jdt.debug.ui,3.5.2.v20100928a_r362,"org.eclipse.jdt.debug.ui.javaAppletShortcut.run",1381583962339
+executed,command,org.eclipse.wst.server.ui,1.1.209.v20111005_1716,"org.eclipse.wst.server.launchShortcut.run",1381583966347
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1381583967987
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1381583975346
+activated,editor,org.eclipse.jdt.ui,3.6.2.r362_v20110203,"org.eclipse.jdt.ui.CompilationUnitEditor",1381583975371
+opened,view,org.eclipse.jdt.ui,3.6.2.r362_v20110203,"org.eclipse.jdt.ui.SourceView",1381583977659
+activated,view,org.eclipse.jdt.ui,3.6.2.r362_v20110203,"org.eclipse.jdt.ui.SourceView",1381583977677
+activated,view,org.eclipse.ui.console,3.5.0.v20100526,"org.eclipse.ui.console.ConsoleView",1381583978653
+activated,view,org.eclipse.jdt.ui,3.6.2.r362_v20110203,"org.eclipse.jdt.ui.PackageExplorer",1381583980357
+executed,command,org.eclipse.wst.server.ui,1.1.209.v20111005_1716,"org.eclipse.wst.server.launchShortcut.run",1381583983160
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1381583985316
+opened,editor,org.eclipse.ui.browser,3.3.1.r36_20101216,"org.eclipse.ui.browser.editor",1381583985538
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1381583985579
+activated,editor,org.eclipse.ui.browser,3.3.1.r36_20101216,"org.eclipse.ui.browser.editor",1381583985593
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1381584970494
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1381584972267
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1381584973184
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1381585046184
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1381585046610
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1381585047511
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1381585048809
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1381585083846
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1381585084493
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1381585532320
+activated,editor,org.eclipse.jdt.ui,3.6.2.r362_v20110203,"org.eclipse.jdt.ui.CompilationUnitEditor",1381585534438
+closed,editor,org.eclipse.ui.browser,3.3.1.r36_20101216,"org.eclipse.ui.browser.editor",1381585534457
+activated,view,org.eclipse.jdt.ui,3.6.2.r362_v20110203,"org.eclipse.jdt.ui.PackageExplorer",1381585536481
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1381585539831
+started,bundle,org.eclipse.jst.servlet.ui,1.1.404.v201101270100,"org.eclipse.jst.servlet.ui",1381585542329
+started,bundle,org.eclipse.wst.common.environment,1.0.400.v200912181832,"org.eclipse.wst.common.environment",1381585542347
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1381585566106
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.file.export",1381585566115
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.file.export",1381585566115
+activated,view,org.eclipse.ui.console,3.5.0.v20100526,"org.eclipse.ui.console.ConsoleView",1381585574891
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1381585576168
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1381586022554
+activated,view,org.eclipse.jdt.ui,3.6.2.r362_v20110203,"org.eclipse.jdt.ui.PackageExplorer",1381586024333
+executed,command,org.eclipse.wst.server.ui,1.1.209.v20111005_1716,"org.eclipse.wst.server.launchShortcut.run",1381586028659
+opened,editor,org.eclipse.ui.browser,3.3.1.r36_20101216,"org.eclipse.ui.browser.editor",1381586033819
+activated,editor,org.eclipse.ui.browser,3.3.1.r36_20101216,"org.eclipse.ui.browser.editor",1381586033864
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1381586035613
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1381586106924
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1381586108109
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1381586116278
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1381586118120
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1381586268533
+activated,view,org.eclipse.jdt.ui,3.6.2.r362_v20110203,"org.eclipse.jdt.ui.PackageExplorer",1381586270216
+started,bundle,org.eclipse.pde.core,3.6.2.v20110210_r362,"org.eclipse.pde.core",1381586278703
+started,bundle,com.google.gdt.eclipse.platform.shared,3.1.3.v201212122040-rel-r36,"com.google.gdt.eclipse.platform.shared",1381586279296
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1381586291357
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1381587013028
+activated,editor,org.eclipse.ui.browser,3.3.1.r36_20101216,"org.eclipse.ui.browser.editor",1381587015107
+activated,editor,org.eclipse.jdt.ui,3.6.2.r362_v20110203,"org.eclipse.jdt.ui.CompilationUnitEditor",1381587015234
+closed,editor,org.eclipse.ui.browser,3.3.1.r36_20101216,"org.eclipse.ui.browser.editor",1381587015294
+activated,view,org.eclipse.jdt.ui,3.6.2.r362_v20110203,"org.eclipse.jdt.ui.PackageExplorer",1381587017247
+opened,editor,org.eclipse.jdt.ui,3.6.2.r362_v20110203,"org.eclipse.jdt.ui.CompilationUnitEditor",1381587019445
+activated,editor,org.eclipse.jdt.ui,3.6.2.r362_v20110203,"org.eclipse.jdt.ui.CompilationUnitEditor",1381587019529
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.file.save",1381587033310
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1381587035021
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1381587037909
+activated,view,org.eclipse.ui.console,3.5.0.v20100526,"org.eclipse.ui.console.ConsoleView",1381587037920
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1381587055082
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1381587188082
+activated,editor,org.eclipse.jdt.ui,3.6.2.r362_v20110203,"org.eclipse.jdt.ui.CompilationUnitEditor",1381587189129
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1381587283115
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1381587284740
+opened,editor,org.eclipse.jdt.ui,3.6.2.r362_v20110203,"org.eclipse.jdt.ui.CompilationUnitEditor",1381587284882
+activated,editor,org.eclipse.jdt.ui,3.6.2.r362_v20110203,"org.eclipse.jdt.ui.CompilationUnitEditor",1381587284981
+executed,command,org.eclipse.ui.ide,3.6.2.M20101201-0800,"org.eclipse.ui.navigate.openResource",1381587284989
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1381587467865
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1381587485889
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1381587634109
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1381587687117
+executed,command,org.eclipse.ui.workbench.texteditor,3.6.1.r361_v20100714-0800,"org.eclipse.ui.edit.text.select.lineStart",1381587709579
+started,bundle,org.eclipse.jdt.junit,3.6.1.r361_v20100825-0800,"org.eclipse.jdt.junit",1381587719831
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.copy",1381587738043
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.paste",1381587739340
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.file.save",1381587748126
+executed,command,org.eclipse.jdt.ui,3.6.2.r362_v20110203,"org.eclipse.jdt.ui.edit.text.java.format",1381587752758
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.file.save",1381587753808
+activated,view,org.eclipse.ui.console,3.5.0.v20100526,"org.eclipse.ui.console.ConsoleView",1381587754812
+activated,editor,org.eclipse.jdt.ui,3.6.2.r362_v20110203,"org.eclipse.jdt.ui.CompilationUnitEditor",1381587756534
+executed,command,org.eclipse.ui.workbench.texteditor,3.6.1.r361_v20100714-0800,"org.eclipse.ui.edit.text.select.lineEnd",1381587772847
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.copy",1381587773179
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.paste",1381587773689
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.file.save",1381587774939
+executed,command,org.eclipse.ui.workbench.texteditor,3.6.1.r361_v20100714-0800,"org.eclipse.ui.edit.text.select.lineEnd",1381587785834
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.copy",1381587786247
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.paste",1381587787686
+executed,command,org.eclipse.ui.workbench.texteditor,3.6.1.r361_v20100714-0800,"org.eclipse.ui.edit.text.goto.lineEnd",1381587790619
+started,bundle,org.eclipse.mylyn.ide.ui,3.6.0.v20110608-1400,"org.eclipse.mylyn.ide.ui",1381587806892
+started,bundle,org.eclipse.jst.ws.jaxws.ui,1.0.1.v201008232129,"org.eclipse.jst.ws.jaxws.ui",1381587807017
+started,bundle,org.eclipse.pde.api.tools,1.0.202.v20100820_r361,"org.eclipse.pde.api.tools",1381587807170
+started,bundle,org.eclipse.pde.api.tools.ui,1.0.201.v20100820_r361,"org.eclipse.pde.api.tools.ui",1381587807173
+started,bundle,org.eclipse.mylyn.java.ui,3.6.0.v20110608-1400,"org.eclipse.mylyn.java.ui",1381587807233
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.text.contentAssist.proposals",1381587809459
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.file.save",1381587820338
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.text.contentAssist.proposals",1381587837821
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.file.save",1381587849031
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.text.contentAssist.proposals",1381587869134
+started,bundle,org.eclipse.mylyn.java.tasks,3.6.0.v20110608-1400,"org.eclipse.mylyn.java.tasks",1381587876932
+started,bundle,org.tigris.subversion.clientadapter.javahl,1.6.17,"org.tigris.subversion.clientadapter.javahl",1381587877114
+started,bundle,org.tigris.subversion.clientadapter.svnkit,1.6.15,"org.tigris.subversion.clientadapter.svnkit",1381587877133
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1381587878199
+no handler,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.copy",1381587878227
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1381587879167
+started,bundle,org.tmatesoft.svnkit,1.3.5.7406,"org.tmatesoft.svnkit",1381587879446
+started,bundle,com.sun.jna,3.2.7,"com.sun.jna",1381587879696
+executed,command,org.eclipse.ui.workbench.texteditor,3.6.1.r361_v20100714-0800,"org.eclipse.ui.edit.text.select.lineEnd",1381587882727
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.copy",1381587883309
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.paste",1381587885164
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.copy",1381587892630
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.paste",1381587893422
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.paste",1381587896451
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.copy",1381587934926
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.paste",1381587935913
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.file.save",1381587936797
+activated,view,org.eclipse.ui.console,3.5.0.v20100526,"org.eclipse.ui.console.ConsoleView",1381587939714
+activated,editor,org.eclipse.jdt.ui,3.6.2.r362_v20110203,"org.eclipse.jdt.ui.CompilationUnitEditor",1381587941090
+activated,view,org.eclipse.ui.console,3.5.0.v20100526,"org.eclipse.ui.console.ConsoleView",1381587944986
+opened,editor,org.eclipse.ui.browser,3.3.1.r36_20101216,"org.eclipse.ui.browser.editor",1381587946485
+activated,editor,org.eclipse.ui.browser,3.3.1.r36_20101216,"org.eclipse.ui.browser.editor",1381587946533
+activated,editor,org.eclipse.jdt.ui,3.6.2.r362_v20110203,"org.eclipse.jdt.ui.CompilationUnitEditor",1381587948563
+closed,editor,org.eclipse.ui.browser,3.3.1.r36_20101216,"org.eclipse.ui.browser.editor",1381587948564
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1381587949696
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1381587963514
+activated,view,org.eclipse.ui.console,3.5.0.v20100526,"org.eclipse.ui.console.ConsoleView",1381587963552
+activated,editor,org.eclipse.jdt.ui,3.6.2.r362_v20110203,"org.eclipse.jdt.ui.CompilationUnitEditor",1381587991223
+executed,command,org.eclipse.ui.workbench.texteditor,3.6.1.r361_v20100714-0800,"org.eclipse.ui.edit.text.select.lineEnd",1381587994795
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.copy",1381587994883
+executed,command,org.eclipse.ui.workbench.texteditor,3.6.1.r361_v20100714-0800,"org.eclipse.ui.edit.text.goto.lineEnd",1381587997158

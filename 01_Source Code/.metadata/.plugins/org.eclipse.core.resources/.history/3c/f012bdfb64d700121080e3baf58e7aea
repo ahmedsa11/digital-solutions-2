@@ -1,0 +1,132 @@
+package com.eyaro.morphology;
+
+import java.util.ArrayList;
+
+import com.eyaro.morphology.bean.Word;
+import com.eyaro.morphology.util.PrefixSuffix;
+import com.eyaro.morphology.util.ReadExcel;
+
+public class Analyzer {
+	
+	public static ArrayList<Word> analyze (Word word)
+	{
+		ArrayList<Word> results = new ArrayList<Word>();
+		
+		// 1. load all prefix suffixes
+		ReadExcel test = new ReadExcel();
+		test.setInputFile("C:/Computer/Work/EYARO/Arabic/PrefixSuffix.xls");
+		ArrayList<String> rows = test.read();
+		ArrayList<PrefixSuffix> prefixSuffixData = PrefixSuffix.load(rows);
+		
+		// 2. Disassemble the word into variations of words in order to reach to the roots
+		ArrayList<Word> variations = release(word);
+		
+		// 3. validate PrefixSuffix 
+		ArrayList<Word> variationsValidated = validateSuffixPrefix(variations, prefixSuffixData);
+		
+		// 4. Add some rules
+		
+		
+		return variations;
+		
+	}
+
+	private static ArrayList<Word> validateSuffixPrefix(
+			ArrayList<Word> variations, ArrayList<PrefixSuffix> prefixSuffixData) {
+		
+		ArrayList<Word> results = new ArrayList<Word>();
+		for(Word w : variations)
+		{
+			for(PrefixSuffix ps : prefixSuffixData)
+			{
+				String prefix = ps.getPrefix();
+				prefix = prefix.replaceAll("[^\\p{L}\\p{N}]", "");
+				
+				String suffix = ps.getSuffix();
+				suffix = suffix.replaceAll("[^\\p{L}\\p{N}]", "");
+				
+				// =============================================
+				if(w.getPrefix().trim().equals(prefix.trim()) && w.getSuffix().trim().equals(suffix.trim()))
+				{
+					results.add(new Word(w.getWord(), ps.getPrefix(), ps.getSuffix()));
+				}
+			}
+		}
+		
+		return results;
+	}
+
+	private static ArrayList<Word> release(Word word) 
+	{
+		ArrayList<Word> variations = new ArrayList<Word>();
+		word.setPrefix("0");
+		word.setSuffix("0");
+		String wordString = word.getWord();
+		// 1. Add the main word.
+		variations.add(word);
+		// 2. match Prefix and suffix
+		String prefix = "";
+		int countStart = 0;
+		for(String ch : word.getChars())
+		{
+			prefix+=ch;
+			if(prefix.length()==wordString.length())
+			{
+				break;
+			}
+			// 2.1 Check if the prefix exists in the prefixes list
+			if (PrefixSuffix.isPrefix(prefix))
+			{
+				// 2.1.1 IF the prefix is exist, then the root will be the remaining word
+				variations.add(new Word(wordString.substring(countStart + 1), prefix, "0"));
+				
+				// 2.1.2 Check the matching between this prefix with different suffixes
+				String suffix = "";
+				ArrayList<String> revChars = word.getReverseChars();
+				int countEnd = revChars.size()-1;
+				
+				for(String revChar : revChars)
+				{
+					suffix= revChar + suffix;
+					if(PrefixSuffix.isSuffix(suffix))
+					{
+						if(PrefixSuffix.isMatch(prefix, suffix))
+						{
+							int start = countStart + 1;
+							int end = countEnd;
+							if(end>start)
+							{
+								variations.add(new Word(wordString.substring(start, end), prefix, suffix));
+							}
+						}
+					}
+					countEnd--;
+				}
+			}
+			countStart++;
+		}
+		
+		// For Suffixes Only
+		String suffix = "";
+		ArrayList<String> revChars = word.getReverseChars();
+		int countEnd = revChars.size()-1;
+		
+		for(String revChar : revChars)
+		{
+			
+			suffix= revChar + suffix;
+			if(suffix.length()==wordString.length())
+			{
+				break;
+			}
+			if(PrefixSuffix.isSuffix(suffix))
+			{
+				variations.add(new Word(wordString.substring(0, countEnd), "0", suffix));
+			}
+			countEnd--;
+		}
+		
+		return variations;
+	}
+	
+}

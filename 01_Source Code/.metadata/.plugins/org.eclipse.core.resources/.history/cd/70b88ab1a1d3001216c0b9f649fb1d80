@@ -1,0 +1,105 @@
+package com.eyaro.morphology.bean;
+
+import java.io.UnsupportedEncodingException;
+import java.util.ArrayList;
+
+public class Word {
+	private String word;
+	private String root;
+	private String prefix;
+	private String suffix;
+	
+	public Word(String word)
+	{
+		byte ptext[] = word.getBytes("ISO-8859-1");
+		try {
+			String value = new String(ptext, "UTF-8");
+			this.word = value;
+		} catch (UnsupportedEncodingException e) {
+			// TODO Auto-generated catch block
+			e.printStackTrace();
+		}
+		
+		
+	}
+	public Word (String word, String prefix, String suffix)
+	{
+		try {
+			byte[] ptext = word.getBytes("ISO-8859-1");
+			String value = new String(ptext, "UTF-8");
+			this.word = value;
+			ptext = prefix.getBytes("ISO-8859-1");
+			value = new String(ptext, "UTF-8");
+			this.prefix = value;
+			ptext = suffix.getBytes("ISO-8859-1");
+			value = new String(ptext, "UTF-8");
+			this.suffix = value;
+		} catch (UnsupportedEncodingException e) {
+			// TODO Auto-generated catch block
+			e.printStackTrace();
+		}
+		
+		
+	}
+	
+	@Override
+	public String toString() {
+		return "Root: "+this.word+"; Prefix:"+this.prefix+"; Suffix:"+this.suffix;
+	}
+
+	public String getWord() {
+		System.out.println(word);
+		return word;
+	}
+
+	public void setWord(String word) {
+		this.word = word;
+	}
+
+	public String getRoot() {
+		return root;
+	}
+
+	public void setRoot(String root) {
+		this.root = root;
+	}
+
+	public String getPrefix() {
+		return prefix;
+	}
+
+	public void setPrefix(String prefix) {
+		this.prefix = prefix;
+	}
+
+	public String getSuffix() {
+		return suffix;
+	}
+
+	public void setSuffix(String suffix) {
+		this.suffix = suffix;
+	}
+	public ArrayList<String> getChars()
+	{
+		ArrayList<String> chars = new ArrayList<String>();
+		
+		for(int i=0;i<this.word.length();i++)
+		{
+			chars.add(Character.toString(this.word.charAt(i)));
+		}
+		return chars;
+			
+	}
+	public ArrayList<String> getReverseChars()
+	{
+		ArrayList<String> chars = new ArrayList<String>();
+		
+		for(int i=this.word.length()-1;i>=0;i--)
+		{
+			chars.add(Character.toString(this.word.charAt(i)));
+		}
+		return chars;
+			
+	}
+	
+}

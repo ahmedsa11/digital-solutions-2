@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;ArabicAnalyzerServer/WebContent/results.jsp&apos; to &apos;analyzer.jsp&apos;" description="Rename resource &apos;results.jsp&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="WebContent/results.jsp" name="analyzer.jsp" stamp="1373719224681" updateReferences="true"/>
+</session>

@@ -1,0 +1,71 @@
+package com.eyaro.morphology.util;
+
+import java.util.ArrayList;
+
+public class CharacterUtil
+{
+	private ArrayList<String> okayChars = new ArrayList<String>();
+
+	private ArrayList<String> al3elaChars = new ArrayList<String>();
+
+	private ArrayList<String> hamazat = new ArrayList<String>();
+	
+	private String[] fa3al = new String[] {"ف", "ع", "ل"};
+
+	private static CharacterUtil util;
+
+	public static CharacterUtil getInstance()
+	{
+		if (util == null)
+		{
+			util = new CharacterUtil();
+		}
+		return util;
+	}
+
+	private CharacterUtil()
+	{
+		hamazat.add("ء");
+		hamazat.add("أ");
+		hamazat.add("إ");
+		hamazat.add("ئ");
+		hamazat.add("ؤ");
+		
+		// Al3ela
+		al3elaChars.add("و");
+		al3elaChars.add("ا");
+		al3elaChars.add("ى");
+		al3elaChars.add("ي");
+		
+		okayChars.add("س");
+		okayChars.add("ل");
+		okayChars.add("ت");
+		okayChars.add("ة");
+		okayChars.add("م");
+		okayChars.add("ن");
+		okayChars.add("ه");
+		
+	
+	}
+
+	public ArrayList<String> getOkayChars()
+	{
+		return okayChars;
+	}
+
+	public ArrayList<String> getAl3elaChars()
+	{
+		return al3elaChars;
+	}
+
+	public ArrayList<String> getHamazat()
+	{
+		return hamazat;
+	}
+
+	public String[] getFa3al()
+	{
+		return fa3al;
+	}
+	
+}

@@ -1,0 +1,9 @@
+INDEX VERSION 1.126
+C:\Computer\Work\EYARO\Arabic\workspace\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\3019172262.index
+\ArabicAnalyzerServer
+C:\Computer\Work\EYARO\Arabic\workspace\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\3742407492.index
+\MorphologicalAnalyzerServer
+C:\My Computer\02_Work\02_Private\01_Eyaro\15_Arabic Development Solution\01_MorphAnalyzer\01_Source Code\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\3019172262.index
+\ArabicAnalyzerServer\src
+C:\Computer\Work\EYARO\Arabic\workspace\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\1934571404.index
+\MorphAnalyzer

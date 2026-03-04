@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<qualifiedTypeNameHistroy>
+<fullyQualifiedTypeName name="java.lang.Character"/>
+<fullyQualifiedTypeName name="com.eyaro.morphology.Main"/>
+<fullyQualifiedTypeName name="javax.servlet.RequestDispatcher"/>
+<fullyQualifiedTypeName name="com.eyaro.morphology.util.ArabicTokenizer"/>
+<fullyQualifiedTypeName name="com.eyaro.morphology.util.ArabicTokenizer.ArabicTokenizerFactory"/>
+<fullyQualifiedTypeName name="java.text.Normalizer"/>
+<fullyQualifiedTypeName name="java.util.regex.Pattern"/>
+<fullyQualifiedTypeName name="edu.stanford.nlp.ling.Word"/>
+<fullyQualifiedTypeName name="edu.stanford.nlp.international.arabic.process.ArabicTokenizer"/>
+<fullyQualifiedTypeName name="java.text.Normalizer.Form"/>
+<fullyQualifiedTypeName name="java.lang.reflect.Array"/>
+<fullyQualifiedTypeName name="com.eyaro.morphology.util.PrefixSuffix"/>
+<fullyQualifiedTypeName name="jxl.Workbook"/>
+<fullyQualifiedTypeName name="org.omg.CORBA.Any"/>
+<fullyQualifiedTypeName name="com.eyaro.morphology.Analyzer"/>
+<fullyQualifiedTypeName name="com.eyaro.morphology.bean.moshtak.MoshtakName"/>
+<fullyQualifiedTypeName name="com.eyaro.morphology.bean.moshtak.MoshtakaVerb"/>
+<fullyQualifiedTypeName name="com.eyaro.morphology.bean.Name"/>
+<fullyQualifiedTypeName name="com.eyaro.morphology.bean.Word"/>
+<fullyQualifiedTypeName name="com.eyaro.morphology.bean.StopWord"/>
+<fullyQualifiedTypeName name="java.util.Hashtable"/>
+<fullyQualifiedTypeName name="com.eyaro.morphology.bean.verb.PastVerb"/>
+<fullyQualifiedTypeName name="com.eyaro.morphology.Verb"/>
+<fullyQualifiedTypeName name="com.eyaro.morphology.util.ExcelLoader"/>
+<fullyQualifiedTypeName name="com.eyaro.morphology.bean.tasreef.TasreefPresentVerb"/>
+<fullyQualifiedTypeName name="com.eyaro.morphology.bean.PresentVerb"/>
+<fullyQualifiedTypeName name="java.util.ArrayList"/>
+<fullyQualifiedTypeName name="com.eyaro.morphology.bean.mo3gam.Mo3gamName"/>
+<fullyQualifiedTypeName name="com.eyaro.morphology.Result"/>
+<fullyQualifiedTypeName name="twitter4j.conf.ConfigurationBuilder"/>
+<fullyQualifiedTypeName name="twitter4j.TwitterFactory"/>
+<fullyQualifiedTypeName name="twitter4j.Twitter"/>
+<fullyQualifiedTypeName name="java.awt.List"/>
+<fullyQualifiedTypeName name="twitter4j.ResponseList"/>
+<fullyQualifiedTypeName name="javax.net.ssl.SSLEngineResult.Status"/>
+<fullyQualifiedTypeName name="twitter4j.Status"/>
+</qualifiedTypeNameHistroy>

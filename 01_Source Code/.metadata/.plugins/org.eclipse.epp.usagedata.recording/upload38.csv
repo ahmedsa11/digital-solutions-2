@@ -1,0 +1,276 @@
+what,kind,bundleId,bundleVersion,description,time
+activated,view,org.eclipse.ui.console,3.5.0.v20100526,"org.eclipse.ui.console.ConsoleView",1373729626173
+error,log,,,"Internal Error",1373729626204
+activated,view,org.eclipse.wst.server.ui,1.1.209.v20111005_1716,"org.eclipse.wst.server.ui.ServersView",1373729627723
+opened,editor,org.eclipse.ui.browser,3.3.1.r36_20101216,"org.eclipse.ui.browser.editor",1373729627834
+activated,editor,org.eclipse.ui.browser,3.3.1.r36_20101216,"org.eclipse.ui.browser.editor",1373729627872
+error,log,,,"Core exception while retrieving the content description",1373729628288
+error,log,,,"Core exception while retrieving the content description",1373729628290
+error,log,,,"Core exception while retrieving the content description",1373729628293
+error,log,,,"Core exception while retrieving the content description",1373729628294
+error,log,,,"Core exception while retrieving the content description",1373729628295
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373729628862
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373729641532
+activated,editor,org.eclipse.jdt.ui,3.6.2.r362_v20110203,"org.eclipse.jdt.ui.CompilationUnitEditor",1373729642950
+error,log,,,"Internal Error",1373729646090
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373729646264
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373729789059
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.file.save",1373729806673
+error,log,,,"Core exception while retrieving the content description",1373729807401
+error,log,,,"Core exception while retrieving the content description",1373729807403
+error,log,,,"Core exception while retrieving the content description",1373729807406
+error,log,,,"Core exception while retrieving the content description",1373729807407
+error,log,,,"Core exception while retrieving the content description",1373729807408
+error,log,,,"Core exception while retrieving the content description",1373729808206
+error,log,,,"Core exception while retrieving the content description",1373729808207
+error,log,,,"Core exception while retrieving the content description",1373729808210
+error,log,,,"Core exception while retrieving the content description",1373729808211
+error,log,,,"Core exception while retrieving the content description",1373729808213
+activated,view,org.eclipse.ui.console,3.5.0.v20100526,"org.eclipse.ui.console.ConsoleView",1373729817259
+activated,view,org.eclipse.wst.server.ui,1.1.209.v20111005_1716,"org.eclipse.wst.server.ui.ServersView",1373729819295
+activated,editor,org.eclipse.jdt.ui,3.6.2.r362_v20110203,"org.eclipse.jdt.ui.CompilationUnitEditor",1373729819670
+error,log,,,"Core exception while retrieving the content description",1373729820250
+error,log,,,"Core exception while retrieving the content description",1373729820251
+error,log,,,"Core exception while retrieving the content description",1373729820254
+error,log,,,"Core exception while retrieving the content description",1373729820256
+error,log,,,"Core exception while retrieving the content description",1373729820257
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373729829333
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373732091635
+opened,editor,org.eclipse.jdt.ui,3.6.2.r362_v20110203,"org.eclipse.jdt.ui.CompilationUnitEditor",1373732094334
+activated,editor,org.eclipse.jdt.ui,3.6.2.r362_v20110203,"org.eclipse.jdt.ui.CompilationUnitEditor",1373732094393
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.text.contentAssist.proposals",1373732125000
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.file.save",1373732127275
+error,log,,,"Core exception while retrieving the content description",1373732128564
+error,log,,,"Core exception while retrieving the content description",1373732128565
+error,log,,,"Core exception while retrieving the content description",1373732128569
+error,log,,,"Core exception while retrieving the content description",1373732128570
+error,log,,,"Core exception while retrieving the content description",1373732128571
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.text.contentAssist.proposals",1373732137926
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.file.save",1373732139918
+error,log,,,"Core exception while retrieving the content description",1373732141070
+error,log,,,"Core exception while retrieving the content description",1373732141071
+error,log,,,"Core exception while retrieving the content description",1373732141076
+error,log,,,"Core exception while retrieving the content description",1373732141077
+error,log,,,"Core exception while retrieving the content description",1373732141078
+error,log,,,"Internal Error",1373732141423
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.text.contentAssist.proposals",1373732148801
+executed,command,org.eclipse.ui.workbench.texteditor,3.6.1.r361_v20100714-0800,"org.eclipse.ui.edit.text.goto.lineStart",1373732151580
+executed,command,org.eclipse.ui.workbench.texteditor,3.6.1.r361_v20100714-0800,"org.eclipse.ui.edit.text.select.lineEnd",1373732152658
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.file.save",1373732153347
+error,log,,,"Core exception while retrieving the content description",1373732154380
+error,log,,,"Core exception while retrieving the content description",1373732154381
+error,log,,,"Core exception while retrieving the content description",1373732154384
+error,log,,,"Core exception while retrieving the content description",1373732154385
+error,log,,,"Core exception while retrieving the content description",1373732154387
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.file.save",1373732173127
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.file.save",1373732177843
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.file.save",1373732187468
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373732238672
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373732239536
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373732239827
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373732250885
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373732258138
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373732259137
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.text.contentAssist.proposals",1373732277037
+error,log,,,"Internal Error",1373732277088
+executed,command,org.eclipse.ui.workbench.texteditor,3.6.1.r361_v20100714-0800,"org.eclipse.ui.edit.text.goto.lineEnd",1373732284668
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.text.contentAssist.proposals",1373732289065
+error,log,,,"Internal Error",1373732289116
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.file.save",1373732291276
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.text.contentAssist.proposals",1373732293045
+error,log,,,"Internal Error",1373732294490
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373732297309
+error,log,,,"Core exception while retrieving the content description",1373732297708
+error,log,,,"Core exception while retrieving the content description",1373732297709
+error,log,,,"Core exception while retrieving the content description",1373732297712
+error,log,,,"Core exception while retrieving the content description",1373732297713
+error,log,,,"Core exception while retrieving the content description",1373732297714
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373732298831
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373732302062
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373732306150
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.file.save",1373732306307
+error,log,,,"Core exception while retrieving the content description",1373732306546
+error,log,,,"Core exception while retrieving the content description",1373732306548
+error,log,,,"Core exception while retrieving the content description",1373732306551
+error,log,,,"Core exception while retrieving the content description",1373732306552
+error,log,,,"Core exception while retrieving the content description",1373732306553
+error,log,,,"Core exception while retrieving the content description",1373732307192
+error,log,,,"Core exception while retrieving the content description",1373732307194
+error,log,,,"Core exception while retrieving the content description",1373732307196
+error,log,,,"Core exception while retrieving the content description",1373732307197
+error,log,,,"Core exception while retrieving the content description",1373732307198
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.file.save",1373732309977
+error,log,,,"Core exception while retrieving the content description",1373732311235
+error,log,,,"Core exception while retrieving the content description",1373732311237
+error,log,,,"Core exception while retrieving the content description",1373732311239
+error,log,,,"Core exception while retrieving the content description",1373732311240
+error,log,,,"Core exception while retrieving the content description",1373732311241
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.file.save",1373732313939
+error,log,,,"Core exception while retrieving the content description",1373732315232
+error,log,,,"Core exception while retrieving the content description",1373732315233
+error,log,,,"Core exception while retrieving the content description",1373732315236
+error,log,,,"Core exception while retrieving the content description",1373732315237
+error,log,,,"Core exception while retrieving the content description",1373732315238
+executed,command,org.eclipse.ui.workbench.texteditor,3.6.1.r361_v20100714-0800,"org.eclipse.ui.edit.text.select.lineEnd",1373732317992
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.copy",1373732318605
+executed,command,org.eclipse.ui.workbench.texteditor,3.6.1.r361_v20100714-0800,"org.eclipse.ui.edit.text.goto.lineEnd",1373732318609
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.paste",1373732319515
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.paste",1373732320632
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.paste",1373732321225
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.file.save",1373732321912
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.copy",1373732332560
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.paste",1373732333699
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.file.save",1373732334370
+activated,editor,org.eclipse.jdt.ui,3.6.2.r362_v20110203,"org.eclipse.jdt.ui.CompilationUnitEditor",1373732335924
+activated,view,org.eclipse.ui.navigator.resources,3.4.202.M20101124-0800,"org.eclipse.ui.navigator.ProjectExplorer",1373732339769
+opened,editor,org.eclipse.jst.jsp.ui,1.1.505.v201110211728,"org.eclipse.jst.jsp.core.jspsource.source",1373732341791
+activated,editor,org.eclipse.jst.jsp.ui,1.1.505.v201110211728,"org.eclipse.jst.jsp.core.jspsource.source",1373732341864
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.cut",1373732356896
+executed,command,org.eclipse.ui.workbench.texteditor,3.6.1.r361_v20100714-0800,"org.eclipse.ui.edit.text.goto.lineEnd",1373732367433
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.file.save",1373732369028
+error,log,,,"Core exception while retrieving the content description",1373732369576
+error,log,,,"Core exception while retrieving the content description",1373732369578
+error,log,,,"Core exception while retrieving the content description",1373732369580
+error,log,,,"Core exception while retrieving the content description",1373732369581
+error,log,,,"Core exception while retrieving the content description",1373732369583
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.undo",1373732376441
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.file.save",1373732380075
+error,log,,,"Core exception while retrieving the content description",1373732380756
+error,log,,,"Core exception while retrieving the content description",1373732380758
+error,log,,,"Core exception while retrieving the content description",1373732380760
+error,log,,,"Core exception while retrieving the content description",1373732380761
+error,log,,,"Core exception while retrieving the content description",1373732380762
+error,log,,,"Internal Error",1373732397622
+executed,command,org.eclipse.ui.workbench.texteditor,3.6.1.r361_v20100714-0800,"org.eclipse.ui.edit.text.goto.lineEnd",1373732408381
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.file.save",1373732411321
+error,log,,,"Core exception while retrieving the content description",1373732412039
+error,log,,,"Core exception while retrieving the content description",1373732412040
+error,log,,,"Core exception while retrieving the content description",1373732412043
+error,log,,,"Core exception while retrieving the content description",1373732412044
+error,log,,,"Core exception while retrieving the content description",1373732412045
+executed,command,org.eclipse.ui.workbench.texteditor,3.6.1.r361_v20100714-0800,"org.eclipse.ui.edit.text.goto.lineEnd",1373732412783
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.paste",1373732414630
+executed,command,org.eclipse.ui.workbench.texteditor,3.6.1.r361_v20100714-0800,"org.eclipse.ui.edit.text.goto.lineEnd",1373732420248
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.file.save",1373732420880
+error,log,,,"Core exception while retrieving the content description",1373732421584
+error,log,,,"Core exception while retrieving the content description",1373732421585
+error,log,,,"Core exception while retrieving the content description",1373732421587
+error,log,,,"Core exception while retrieving the content description",1373732421588
+error,log,,,"Core exception while retrieving the content description",1373732421590
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.file.save",1373732427214
+error,log,,,"Core exception while retrieving the content description",1373732428086
+error,log,,,"Core exception while retrieving the content description",1373732428087
+error,log,,,"Core exception while retrieving the content description",1373732428090
+error,log,,,"Core exception while retrieving the content description",1373732428091
+error,log,,,"Core exception while retrieving the content description",1373732428092
+activated,view,org.eclipse.ui.console,3.5.0.v20100526,"org.eclipse.ui.console.ConsoleView",1373732430813
+activated,editor,org.eclipse.jst.jsp.ui,1.1.505.v201110211728,"org.eclipse.jst.jsp.core.jspsource.source",1373732432166
+activated,view,org.eclipse.wst.server.ui,1.1.209.v20111005_1716,"org.eclipse.wst.server.ui.ServersView",1373732434826
+activated,view,org.eclipse.ui.console,3.5.0.v20100526,"org.eclipse.ui.console.ConsoleView",1373732435547
+error,log,,,"Core exception while retrieving the content description",1373732435583
+error,log,,,"Core exception while retrieving the content description",1373732435585
+error,log,,,"Core exception while retrieving the content description",1373732435589
+error,log,,,"Core exception while retrieving the content description",1373732435590
+error,log,,,"Core exception while retrieving the content description",1373732435592
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373732436594
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373732437096
+activated,view,org.eclipse.wst.server.ui,1.1.209.v20111005_1716,"org.eclipse.wst.server.ui.ServersView",1373732437102
+opened,editor,org.eclipse.ui.browser,3.3.1.r36_20101216,"org.eclipse.ui.browser.editor",1373732437226
+activated,editor,org.eclipse.ui.browser,3.3.1.r36_20101216,"org.eclipse.ui.browser.editor",1373732437256
+error,log,,,"Core exception while retrieving the content description",1373732437851
+error,log,,,"Core exception while retrieving the content description",1373732437853
+error,log,,,"Core exception while retrieving the content description",1373732437855
+error,log,,,"Core exception while retrieving the content description",1373732437856
+error,log,,,"Core exception while retrieving the content description",1373732437857
+activated,editor,org.eclipse.jdt.ui,3.6.2.r362_v20110203,"org.eclipse.jdt.ui.CompilationUnitEditor",1373732463186
+activated,editor,org.eclipse.jdt.ui,3.6.2.r362_v20110203,"org.eclipse.jdt.ui.CompilationUnitEditor",1373732465756
+executed,command,org.eclipse.ui.workbench.texteditor,3.6.1.r361_v20100714-0800,"org.eclipse.ui.edit.text.goto.lineStart",1373732486303
+executed,command,org.eclipse.ui.workbench.texteditor,3.6.1.r361_v20100714-0800,"org.eclipse.ui.edit.text.goto.lineEnd",1373732488690
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.text.contentAssist.proposals",1373732490624
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.file.save",1373732504155
+error,log,,,"Core exception while retrieving the content description",1373732505409
+error,log,,,"Core exception while retrieving the content description",1373732505410
+error,log,,,"Core exception while retrieving the content description",1373732505413
+error,log,,,"Core exception while retrieving the content description",1373732505415
+error,log,,,"Core exception while retrieving the content description",1373732505416
+error,log,,,"Core exception while retrieving the content description",1373732505906
+error,log,,,"Core exception while retrieving the content description",1373732505908
+error,log,,,"Core exception while retrieving the content description",1373732505910
+error,log,,,"Core exception while retrieving the content description",1373732505911
+error,log,,,"Core exception while retrieving the content description",1373732505913
+activated,view,org.eclipse.ui.console,3.5.0.v20100526,"org.eclipse.ui.console.ConsoleView",1373732506331
+activated,view,org.eclipse.wst.server.ui,1.1.209.v20111005_1716,"org.eclipse.wst.server.ui.ServersView",1373732508651
+error,log,,,"Core exception while retrieving the content description",1373732509595
+error,log,,,"Core exception while retrieving the content description",1373732509596
+error,log,,,"Core exception while retrieving the content description",1373732509599
+error,log,,,"Core exception while retrieving the content description",1373732509601
+error,log,,,"Core exception while retrieving the content description",1373732509602
+activated,editor,org.eclipse.jdt.ui,3.6.2.r362_v20110203,"org.eclipse.jdt.ui.CompilationUnitEditor",1373732509915
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.copy",1373732510474
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.text.contentAssist.contextInformation",1373732511771
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.paste",1373732513159
+executed,command,org.eclipse.ui.workbench.texteditor,3.6.1.r361_v20100714-0800,"org.eclipse.ui.edit.text.goto.lineEnd",1373732514477
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.file.save",1373732514977
+error,log,,,"Core exception while retrieving the content description",1373732515961
+error,log,,,"Core exception while retrieving the content description",1373732515962
+error,log,,,"Core exception while retrieving the content description",1373732515965
+error,log,,,"Core exception while retrieving the content description",1373732515967
+error,log,,,"Core exception while retrieving the content description",1373732515970
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.text.contentAssist.contextInformation",1373732519465
+executed,command,org.eclipse.ui.workbench.texteditor,3.6.1.r361_v20100714-0800,"org.eclipse.ui.edit.text.goto.lineEnd",1373732526927
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.text.contentAssist.proposals",1373732528938
+error,log,,,"Internal Error",1373732531327
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373732537642
+error,log,,,"Internal Error",1373732537700
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373732538068
+executed,command,org.eclipse.ui.workbench.texteditor,3.6.1.r361_v20100714-0800,"org.eclipse.ui.edit.text.goto.lineStart",1373732553391
+executed,command,org.eclipse.ui.workbench.texteditor,3.6.1.r361_v20100714-0800,"org.eclipse.ui.edit.text.select.lineEnd",1373732553780
+executed,command,org.eclipse.ui.workbench.texteditor,3.6.1.r361_v20100714-0800,"org.eclipse.ui.edit.text.select.lineEnd",1373732554933
+error,log,,,"Core exception while retrieving the content description",1373732555040
+error,log,,,"Core exception while retrieving the content description",1373732555041
+error,log,,,"Core exception while retrieving the content description",1373732555044
+error,log,,,"Core exception while retrieving the content description",1373732555045
+error,log,,,"Core exception while retrieving the content description",1373732555046
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.undo",1373732555647
+executed,command,org.eclipse.ui.workbench.texteditor,3.6.1.r361_v20100714-0800,"org.eclipse.ui.edit.text.select.lineStart",1373732556844
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.undo",1373732557432
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.undo",1373732557715
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.undo",1373732557926
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.undo",1373732558160
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.undo",1373732558442
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.undo",1373732559028
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.undo",1373732560125
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.undo",1373732560465
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.undo",1373732560905
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.undo",1373732561298
+executed,command,org.eclipse.ui.workbench.texteditor,3.6.1.r361_v20100714-0800,"org.eclipse.ui.edit.text.select.lineStart",1373732561829
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.file.save",1373732563009
+executed,command,org.eclipse.ui.workbench.texteditor,3.6.1.r361_v20100714-0800,"org.eclipse.ui.edit.text.select.lineStart",1373732563478
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.file.save",1373732565189
+executed,command,org.eclipse.ui.workbench.texteditor,3.6.1.r361_v20100714-0800,"org.eclipse.ui.edit.text.goto.lineEnd",1373732565924
+error,log,,,"Core exception while retrieving the content description",1373732566073
+error,log,,,"Core exception while retrieving the content description",1373732566074
+error,log,,,"Core exception while retrieving the content description",1373732566077
+error,log,,,"Core exception while retrieving the content description",1373732566078
+error,log,,,"Core exception while retrieving the content description",1373732566079
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373732568369
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373732569954
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373732570318
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373732571706
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373732585579
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373732586829
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373732590171
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373732591032
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373732594615
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373732595683
+executed,command,org.eclipse.ui.workbench.texteditor,3.6.1.r361_v20100714-0800,"org.eclipse.ui.edit.text.goto.lineStart",1373732597847
+executed,command,org.eclipse.ui.workbench.texteditor,3.6.1.r361_v20100714-0800,"org.eclipse.ui.edit.text.select.lineEnd",1373732598227
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.copy",1373732598541
+executed,command,org.eclipse.ui.workbench.texteditor,3.6.1.r361_v20100714-0800,"org.eclipse.ui.edit.text.goto.lineEnd",1373732598729
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.paste",1373732599203
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373732599660
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373732601075
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.paste",1373732602277
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.paste",1373732602684
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.paste",1373732603077
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.paste",1373732603407

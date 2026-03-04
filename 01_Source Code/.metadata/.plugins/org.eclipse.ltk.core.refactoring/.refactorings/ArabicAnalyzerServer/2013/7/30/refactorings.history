@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename local variable &apos;mo3gamNames&apos; in &apos;com.eyaro.morphology.util.ReadExcel.readMo3gamNames()&apos; to &apos;htMo3gamNames&apos;&#x0D;&#x0A;- Original project: &apos;ArabicAnalyzerServer&apos;&#x0D;&#x0A;- Original element: &apos;com.eyaro.morphology.util.ReadExcel.readMo3gamNames().mo3gamNames&apos;&#x0D;&#x0A;- Renamed element: &apos;mo3gamNames&apos;&#x0D;&#x0A;- Update references to refactored element" description="Rename local variable &apos;mo3gamNames&apos;" id="org.eclipse.jdt.ui.rename.local.variable" input="/src&lt;com.eyaro.morphology.util{ReadExcel.java[ReadExcel~readMo3gamNames@mo3gamNames!2944!3045!2985!2995!QHashtable\&lt;QString;QArrayList\&lt;QMo3gamName;&gt;;&gt;;" name="htMo3gamNames" references="true" stamp="1374365272619" version="1.0"/>
+</session>

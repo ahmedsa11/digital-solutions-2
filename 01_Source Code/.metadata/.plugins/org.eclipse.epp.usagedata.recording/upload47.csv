@@ -1,0 +1,276 @@
+what,kind,bundleId,bundleVersion,description,time
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373756993726
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373757009113
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373757023357
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373757186164
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373757186461
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373757202957
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373757215799
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373757217711
+executed,command,org.eclipse.ui.workbench.texteditor,3.6.1.r361_v20100714-0800,"org.eclipse.ui.edit.text.goto.lineStart",1373757234188
+executed,command,org.eclipse.ui.workbench.texteditor,3.6.1.r361_v20100714-0800,"org.eclipse.ui.edit.text.select.lineEnd",1373757234692
+executed,command,org.eclipse.ui.workbench.texteditor,3.6.1.r361_v20100714-0800,"org.eclipse.ui.edit.text.select.lineEnd",1373757237067
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373757239098
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373757254185
+executed,command,org.eclipse.ui.workbench.texteditor,3.6.1.r361_v20100714-0800,"org.eclipse.ui.edit.text.select.lineStart",1373757257753
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.file.save",1373757258750
+executed,command,org.eclipse.ui.workbench.texteditor,3.6.1.r361_v20100714-0800,"org.eclipse.ui.edit.text.select.lineStart",1373757263465
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.file.save",1373757271231
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373757281559
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373757282640
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373757293532
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373757297088
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373757300397
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373757327085
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373757327466
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373757331512
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373757332291
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373757506333
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373757511853
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373757512470
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373757513535
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373757513997
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.copy",1373757519253
+executed,command,org.eclipse.ui.workbench.texteditor,3.6.1.r361_v20100714-0800,"org.eclipse.ui.edit.text.goto.lineEnd",1373757520783
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.text.contentAssist.proposals",1373757526375
+error,log,,,"Internal Error",1373757527847
+error,log,,,"Internal Error",1373757527916
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.text.contentAssist.proposals",1373757539904
+error,log,,,"Internal Error",1373757541331
+error,log,,,"Internal Error",1373757541456
+executed,command,org.eclipse.ui.workbench.texteditor,3.6.1.r361_v20100714-0800,"org.eclipse.ui.edit.text.goto.lineEnd",1373757543379
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.file.save",1373757545175
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373757546559
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373757547036
+executed,command,org.eclipse.ui.workbench.texteditor,3.6.1.r361_v20100714-0800,"org.eclipse.ui.edit.text.select.lineEnd",1373757548735
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.copy",1373757549134
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.paste",1373757550741
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373757552083
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373757552660
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.text.contentAssist.proposals",1373757559182
+executed,command,org.eclipse.ui.workbench.texteditor,3.6.1.r361_v20100714-0800,"org.eclipse.ui.edit.text.goto.lineEnd",1373757560375
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373757564341
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373757567169
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.copy",1373757571300
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.paste",1373757572250
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.file.save",1373757572990
+executed,command,org.eclipse.ui.workbench.texteditor,3.6.1.r361_v20100714-0800,"org.eclipse.ui.edit.text.goto.lineEnd",1373757573664
+executed,command,org.eclipse.ui.workbench.texteditor,3.6.1.r361_v20100714-0800,"org.eclipse.ui.edit.text.select.lineEnd",1373757576041
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.copy",1373757576323
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.paste",1373757577174
+executed,command,org.eclipse.ui.workbench.texteditor,3.6.1.r361_v20100714-0800,"org.eclipse.ui.edit.text.select.lineStart",1373757578178
+executed,command,org.eclipse.ui.workbench.texteditor,3.6.1.r361_v20100714-0800,"org.eclipse.ui.edit.text.goto.lineStart",1373757582412
+executed,command,org.eclipse.ui.workbench.texteditor,3.6.1.r361_v20100714-0800,"org.eclipse.ui.edit.text.select.lineEnd",1373757582769
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.copy",1373757583187
+executed,command,org.eclipse.ui.workbench.texteditor,3.6.1.r361_v20100714-0800,"org.eclipse.ui.edit.text.goto.lineEnd",1373757583445
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.paste",1373757584014
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.paste",1373757584610
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373757585735
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373757587718
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.paste",1373757589000
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373757589479
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373757591749
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.paste",1373757592922
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373757593386
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373757594919
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.paste",1373757596187
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.file.save",1373757596883
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.file.save",1373757602012
+executed,command,org.eclipse.ui.workbench.texteditor,3.6.1.r361_v20100714-0800,"org.eclipse.ui.edit.text.goto.lineStart",1373757604920
+executed,command,org.eclipse.ui.workbench.texteditor,3.6.1.r361_v20100714-0800,"org.eclipse.ui.edit.text.select.lineStart",1373757605573
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.file.save",1373757606603
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373757619967
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373757657004
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373757657411
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373757658508
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373757658846
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373757730681
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373757731005
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373757731503
+executed,command,org.eclipse.ui.workbench.texteditor,3.6.1.r361_v20100714-0800,"org.eclipse.ui.edit.text.goto.lineEnd",1373757734384
+executed,command,org.eclipse.ui.workbench.texteditor,3.6.1.r361_v20100714-0800,"org.eclipse.ui.edit.text.goto.lineStart",1373757735304
+executed,command,org.eclipse.ui.workbench.texteditor,3.6.1.r361_v20100714-0800,"org.eclipse.ui.edit.text.select.lineEnd",1373757735782
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.copy",1373757736132
+executed,command,org.eclipse.ui.workbench.texteditor,3.6.1.r361_v20100714-0800,"org.eclipse.ui.edit.text.goto.lineEnd",1373757736291
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.paste",1373757737059
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373757740708
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373758089299
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373758095365
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373758097425
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373758099335
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373758101918
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373758102621
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373758104426
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373758111515
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373758112629
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373758113872
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373758115726
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373758116494
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373758117805
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373758118871
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373758120666
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373758121835
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373758123206
+executed,command,org.eclipse.ui.workbench.texteditor,3.6.1.r361_v20100714-0800,"org.eclipse.ui.edit.text.select.lineEnd",1373758127023
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.copy",1373758127414
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.paste",1373758127886
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.copy",1373758132971
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.paste",1373758134085
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.file.save",1373758134731
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373758135403
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373758136505
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373758138908
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373758139680
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373758140067
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373758140830
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373758142918
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373758143735
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373758147407
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373758149959
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.copy",1373758152912
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373758156198
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373758158791
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.copy",1373758161947
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.paste",1373758163918
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.file.save",1373758167909
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373758171680
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373758172683
+executed,command,org.eclipse.ui.workbench.texteditor,3.6.1.r361_v20100714-0800,"org.eclipse.ui.edit.text.select.lineStart",1373758176728
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.file.save",1373758177400
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373758177703
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373758178762
+executed,command,org.eclipse.ui.workbench.texteditor,3.6.1.r361_v20100714-0800,"org.eclipse.ui.edit.text.select.lineStart",1373758179696
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.file.save",1373758180716
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.copy",1373758187579
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373758188429
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373758200884
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373758209916
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373758222238
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373758223154
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373758225069
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373758225775
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373758293039
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373758295345
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373758364986
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373758366486
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373758367096
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373758368004
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373758370429
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373758375908
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373758376988
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373758380996
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373758382632
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373758387103
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373758388605
+executed,command,org.eclipse.ui.workbench.texteditor,3.6.1.r361_v20100714-0800,"org.eclipse.ui.edit.text.goto.lineStart",1373758396446
+executed,command,org.eclipse.ui.workbench.texteditor,3.6.1.r361_v20100714-0800,"org.eclipse.ui.edit.text.select.lineEnd",1373758397172
+executed,command,org.eclipse.ui.workbench.texteditor,3.6.1.r361_v20100714-0800,"org.eclipse.ui.edit.text.select.lineEnd",1373758399032
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.copy",1373758399417
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.paste",1373758400315
+error,log,,,"Internal Error",1373758403118
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.file.save",1373758413180
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373758413809
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373758415307
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.copy",1373758417959
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.paste",1373758419134
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.file.save",1373758422190
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373758422643
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373758451174
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373758452206
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373758456572
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373758458245
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373758460000
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373758463332
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373758463730
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373758465172
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373758465975
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373758466883
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373758479077
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373758480677
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373758481422
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373758482858
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373758485200
+executed,command,org.eclipse.ui.workbench.texteditor,3.6.1.r361_v20100714-0800,"org.eclipse.ui.edit.text.select.lineStart",1373758489335
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.file.save",1373758490263
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373758493354
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373758494051
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373758494659
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373758502004
+activated,view,org.eclipse.ui.console,3.5.0.v20100526,"org.eclipse.ui.console.ConsoleView",1373758503089
+activated,editor,org.eclipse.jdt.ui,3.6.2.r362_v20110203,"org.eclipse.jdt.ui.CompilationUnitEditor",1373758504273
+activated,view,org.eclipse.wst.server.ui,1.1.209.v20111005_1716,"org.eclipse.wst.server.ui.ServersView",1373758507145
+error,log,,,"Core exception while retrieving the content description",1373758507491
+error,log,,,"Core exception while retrieving the content description",1373758507493
+error,log,,,"Core exception while retrieving the content description",1373758507497
+error,log,,,"Core exception while retrieving the content description",1373758507499
+error,log,,,"Core exception while retrieving the content description",1373758507500
+activated,view,org.eclipse.ui.console,3.5.0.v20100526,"org.eclipse.ui.console.ConsoleView",1373758507897
+activated,view,org.eclipse.wst.server.ui,1.1.209.v20111005_1716,"org.eclipse.wst.server.ui.ServersView",1373758509400
+error,log,,,"Core exception while retrieving the content description",1373758509848
+error,log,,,"Core exception while retrieving the content description",1373758509849
+error,log,,,"Core exception while retrieving the content description",1373758509852
+error,log,,,"Core exception while retrieving the content description",1373758509854
+error,log,,,"Core exception while retrieving the content description",1373758509855
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373758513325
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373758524004
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373758524805
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373758548971
+activated,view,org.eclipse.ui.console,3.5.0.v20100526,"org.eclipse.ui.console.ConsoleView",1373758548977
+activated,editor,org.eclipse.jdt.ui,3.6.2.r362_v20110203,"org.eclipse.jdt.ui.CompilationUnitEditor",1373758574164
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373758576620
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373758578050
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373758599712
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373758601019
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373758617449
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373758619549
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373758633606
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373758634609
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373758635401
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373758637056
+error,log,,,"Internal Error",1373758648104
+executed,command,,,"AUTOGEN:::org.eclipse.jdt.debug.CompilationUnitEditor.BreakpointRulerActions/org.eclipse.jdt.debug.ui.actions.ManageBreakpointRulerAction",1373758656185
+activated,view,org.eclipse.ui.console,3.5.0.v20100526,"org.eclipse.ui.console.ConsoleView",1373758657951
+activated,view,org.eclipse.wst.server.ui,1.1.209.v20111005_1716,"org.eclipse.wst.server.ui.ServersView",1373758658905
+error,log,,,"Core exception while retrieving the content description",1373758659667
+error,log,,,"Core exception while retrieving the content description",1373758659669
+error,log,,,"Core exception while retrieving the content description",1373758659672
+error,log,,,"Core exception while retrieving the content description",1373758659673
+error,log,,,"Core exception while retrieving the content description",1373758659674
+error,log,,,"Core exception while retrieving the content description",1373758661745
+error,log,,,"Core exception while retrieving the content description",1373758661747
+error,log,,,"Core exception while retrieving the content description",1373758661752
+error,log,,,"Core exception while retrieving the content description",1373758661754
+error,log,,,"Core exception while retrieving the content description",1373758661756
+activated,view,org.eclipse.ui.console,3.5.0.v20100526,"org.eclipse.ui.console.ConsoleView",1373758662149
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373758663275
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373758663501
+activated,view,org.eclipse.wst.server.ui,1.1.209.v20111005_1716,"org.eclipse.wst.server.ui.ServersView",1373758663506
+error,log,,,"Core exception while retrieving the content description",1373758663894
+error,log,,,"Core exception while retrieving the content description",1373758663896
+error,log,,,"Core exception while retrieving the content description",1373758663898
+error,log,,,"Core exception while retrieving the content description",1373758663900
+error,log,,,"Core exception while retrieving the content description",1373758663901
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373758666105
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373758672048
+activated,view,org.eclipse.debug.ui,3.6.3.v20101201_r362,"org.eclipse.debug.ui.DebugView",1373758672120
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373758675995
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373758678843
+activated,editor,org.eclipse.jdt.ui,3.6.2.r362_v20110203,"org.eclipse.jdt.ui.CompilationUnitEditor",1373758678863
+executed,command,org.eclipse.jdt.debug.ui,3.5.2.v20100928a_r362,"org.eclipse.jdt.debug.ui.commands.Inspect",1373758687784
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373758687815
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373758689076
+executed,command,org.eclipse.debug.ui,3.6.3.v20101201_r362,"org.eclipse.debug.ui.commands.StepOver",1373758692558
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373758703209
+executed,command,org.eclipse.jdt.debug.ui,3.5.2.v20100928a_r362,"org.eclipse.jdt.debug.ui.commands.Inspect",1373758703220
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1373758705082
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.undo",1373758728377
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.undo",1373758730029
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.undo",1373758730603
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.undo",1373758731583
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.redo",1373758732792
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.redo",1373758732970
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.redo",1373758733362
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.redo",1373758733822
+executed,command,org.eclipse.ui.workbench.texteditor,3.6.1.r361_v20100714-0800,"org.eclipse.ui.edit.text.goto.lineEnd",1373758748934
+executed,command,org.eclipse.ui.workbench.texteditor,3.6.1.r361_v20100714-0800,"org.eclipse.ui.edit.text.goto.lineEnd",1373758759167
+executed,command,org.eclipse.ui.workbench.texteditor,3.6.1.r361_v20100714-0800,"org.eclipse.ui.edit.text.goto.lineEnd",1373758786392

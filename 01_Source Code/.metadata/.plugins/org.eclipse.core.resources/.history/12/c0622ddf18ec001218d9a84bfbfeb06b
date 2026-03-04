@@ -1,0 +1,105 @@
+package com.eyaro.morphology;
+
+import java.util.ArrayList;
+
+import com.eyaro.morphology.bean.Word;
+import com.eyaro.morphology.util.PrefixSuffix;
+import com.eyaro.morphology.util.StartPrefixEndSuffix;
+
+public class Analyzer {
+	
+	public static ArrayList<Word> analyze (Word word, String workingDirectory)
+	{
+		//ArrayList<Word> results = new ArrayList<Word>();
+		
+		StartPrefixEndSuffix startPrefixEndSuffix = StartPrefixEndSuffix.getInstance(workingDirectory+"\\"+"StartPrefixEndSuffix.xls");
+		
+		// 2. Disassemble the word into variations of words in order to reach to the roots
+		ArrayList<Word> variations = release(word, startPrefixEndSuffix);
+		
+		return variations;
+		
+	}
+	private static ArrayList<Word> release(Word word, StartPrefixEndSuffix startPrefixEndSuffix) 
+	{
+		ArrayList<Word> variations = new ArrayList<Word>();
+		String wordString = word.getWord();
+		// 1. Add the main word.
+		variations.add(word);
+		// 2. Check Prefixes
+		String startPrefix = Character.toString(wordString.charAt(0));
+		ArrayList<String> possiblePrefix = new ArrayList<String>();
+		if (startPrefixEndSuffix.getStartPrefix().containsKey(startPrefix)) 
+		{
+			String prefix = "";
+			int countStart = 0;
+			for (String ch : word.getChars()) 
+			{
+				prefix += ch;
+				if (prefix.length() > startPrefixEndSuffix.getStartPrefix().get(startPrefix) || prefix.length() >= word.getChars().size()) {
+					break;
+				}
+
+				variations.add(new Word(wordString.substring(countStart + 1), prefix, "0"));
+				
+				possiblePrefix.add(prefix);
+				countStart++;
+			}
+		}
+
+		// 3. Check Suffixes 
+
+		String endSuffix = Character.toString(wordString.charAt(wordString.length() - 1));
+		
+		if (startPrefixEndSuffix.getEndSuffix().containsKey(endSuffix)) 
+		{
+			String suffix = "";
+			ArrayList<String> revChars = word.getReverseChars();
+			int countEnd = revChars.size() - 1;
+			for (String revChar : revChars) 
+			{
+
+				suffix = revChar + suffix;
+				if (suffix.length() > startPrefixEndSuffix.getEndSuffix().get(endSuffix) || suffix.length() >= word.getChars().size()) 
+				{
+					break;
+				}
+				variations.add(new Word(wordString.substring(0, countEnd),"0", suffix));
+				for (String pref : possiblePrefix) 
+				{
+					if(pref.length() + suffix.length() >= wordString.length())
+						break;
+					
+					String newWord = wordString.substring(pref.length(), wordString.length()-suffix.length());
+					variations.add(new Word(newWord, pref, suffix));
+				}
+				countEnd--;
+			}
+		}
+		return variations;
+	}
+	private static ArrayList<Word> validateSuffixPrefix(
+			ArrayList<Word> variations, ArrayList<PrefixSuffix> prefixSuffixData) {
+		
+		ArrayList<Word> results = new ArrayList<Word>();
+		for(Word w : variations)
+		{
+			for(PrefixSuffix ps : prefixSuffixData)
+			{
+				String prefix = ps.getPrefix();
+				prefix = prefix.replaceAll("[^\\p{L}\\p{N}]", "");
+				
+				String suffix = ps.getSuffix();
+				suffix = suffix.replaceAll("[^\\p{L}\\p{N}]", "");
+				
+				// =============================================
+				if(w.getPrefix().trim().equals(prefix.trim()) && w.getSuffix().trim().equals(suffix.trim()))
+				{
+					results.add(new Word(w.getWord(), ps.getPrefix(), ps.getSuffix()));
+				}
+			}
+		}
+		
+		return results;
+	}
+}

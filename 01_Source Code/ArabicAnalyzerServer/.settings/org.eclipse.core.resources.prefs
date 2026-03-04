@@ -1,0 +1,10 @@
+#Sun Dec 15 20:44:04 EET 2013
+eclipse.preferences.version=1
+encoding//src/AnalyzerServlet.java=UTF-8
+encoding//src/MorohServlet.java=UTF-8
+encoding//src/com/eyaro/morphology/Analyzer.java=UTF-8
+encoding//src/com/eyaro/morphology/bean/Word.java=UTF-8
+encoding//src/com/eyaro/morphology/bean/moshtak/MoshtakName.java=UTF-8
+encoding//src/com/eyaro/morphology/common/Constants.java=UTF-8
+encoding//src/com/eyaro/morphology/util/CharacterUtil.java=UTF-8
+encoding//src/com/eyaro/morphology/util/ExcelLoader.java=UTF-8

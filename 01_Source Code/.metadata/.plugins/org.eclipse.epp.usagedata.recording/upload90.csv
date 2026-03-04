@@ -1,0 +1,251 @@
+what,kind,bundleId,bundleVersion,description,time
+error,log,,,"Exception occurred in listener of Java element change notification",1380320872261
+opened,editor,org.eclipse.jdt.ui,3.6.2.r362_v20110203,"org.eclipse.jdt.ui.CompilationUnitEditor",1380320873450
+activated,editor,org.eclipse.jdt.ui,3.6.2.r362_v20110203,"org.eclipse.jdt.ui.CompilationUnitEditor",1380320873502
+activated,view,org.eclipse.ui.console,3.5.0.v20100526,"org.eclipse.ui.console.ConsoleView",1380320875175
+activated,editor,org.eclipse.jdt.ui,3.6.2.r362_v20110203,"org.eclipse.jdt.ui.CompilationUnitEditor",1380320877877
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.paste",1380320879982
+executed,command,org.eclipse.ui.workbench.texteditor,3.6.1.r361_v20100714-0800,"org.eclipse.ui.edit.text.select.lineEnd",1380320882341
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.file.save",1380320883239
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.copy",1380320895144
+executed,command,org.eclipse.ui.workbench.texteditor,3.6.1.r361_v20100714-0800,"org.eclipse.ui.edit.text.goto.lineStart",1380320907173
+executed,command,org.eclipse.ui.workbench.texteditor,3.6.1.r361_v20100714-0800,"org.eclipse.ui.edit.text.select.lineEnd",1380320907740
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.cut",1380320908470
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.file.save",1380320910027
+activated,editor,org.eclipse.jdt.ui,3.6.2.r362_v20110203,"org.eclipse.jdt.ui.CompilationUnitEditor",1380320913898
+error,log,,,"Problems occurred when invoking code from plug-in: ""org.eclipse.jdt.core"".",1380320914841
+error,log,,,"Exception occurred in listener of Java element change notification",1380320914842
+executed,command,org.eclipse.ui.workbench.texteditor,3.6.1.r361_v20100714-0800,"org.eclipse.ui.edit.text.goto.lineEnd",1380320918423
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.paste",1380320924443
+error,log,,,"Problems occurred when invoking code from plug-in: ""org.eclipse.jdt.core"".",1380320924972
+error,log,,,"Exception occurred in listener of Java element change notification",1380320924973
+error,log,,,"Problems occurred when invoking code from plug-in: ""org.eclipse.jdt.core"".",1380320925878
+error,log,,,"Exception occurred in listener of Java element change notification",1380320925878
+error,log,,,"Problems occurred when invoking code from plug-in: ""org.eclipse.jdt.core"".",1380320926888
+error,log,,,"Exception occurred in listener of Java element change notification",1380320926888
+error,log,,,"Problems occurred when invoking code from plug-in: ""org.eclipse.jdt.core"".",1380320927011
+error,log,,,"Exception occurred in listener of Java element change notification",1380320927013
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.file.save",1380320927049
+error,log,,,"Problems occurred when invoking code from plug-in: ""org.eclipse.jdt.core"".",1380320927897
+error,log,,,"Exception occurred in listener of Java element change notification",1380320927898
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.copy",1380320929687
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.paste",1380320935462
+error,log,,,"Problems occurred when invoking code from plug-in: ""org.eclipse.jdt.core"".",1380320935986
+error,log,,,"Exception occurred in listener of Java element change notification",1380320935987
+error,log,,,"Problems occurred when invoking code from plug-in: ""org.eclipse.jdt.core"".",1380320936910
+error,log,,,"Exception occurred in listener of Java element change notification",1380320936910
+error,log,,,"Problems occurred when invoking code from plug-in: ""org.eclipse.jdt.core"".",1380320937427
+error,log,,,"Exception occurred in listener of Java element change notification",1380320937428
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.file.save",1380320937437
+error,log,,,"Problems occurred when invoking code from plug-in: ""org.eclipse.jdt.core"".",1380320938449
+error,log,,,"Exception occurred in listener of Java element change notification",1380320938450
+activated,editor,org.eclipse.jdt.ui,3.6.2.r362_v20110203,"org.eclipse.jdt.ui.CompilationUnitEditor",1380320940191
+executed,command,org.eclipse.ui.workbench.texteditor,3.6.1.r361_v20100714-0800,"org.eclipse.ui.edit.text.select.lineEnd",1380320943986
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.copy",1380320948433
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.paste",1380320950628
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.file.save",1380320953231
+executed,command,org.eclipse.ui.workbench.texteditor,3.6.1.r361_v20100714-0800,"org.eclipse.ui.edit.text.select.lineEnd",1380320956235
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.file.save",1380320958619
+executed,command,org.eclipse.ui.workbench.texteditor,3.6.1.r361_v20100714-0800,"org.eclipse.ui.edit.text.goto.lineEnd",1380320959974
+executed,command,org.eclipse.ui.workbench.texteditor,3.6.1.r361_v20100714-0800,"org.eclipse.ui.edit.text.goto.lineEnd",1380320960854
+executed,command,org.eclipse.ui.workbench.texteditor,3.6.1.r361_v20100714-0800,"org.eclipse.ui.edit.text.goto.lineEnd",1380320961414
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.text.contentAssist.proposals",1380320963145
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.undo",1380320967620
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.undo",1380320968001
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.undo",1380320968524
+executed,command,org.eclipse.ui.workbench.texteditor,3.6.1.r361_v20100714-0800,"org.eclipse.ui.edit.text.select.lineEnd",1380320972193
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.paste",1380320973949
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.file.save",1380320974936
+executed,command,org.eclipse.ui.workbench.texteditor,3.6.1.r361_v20100714-0800,"org.eclipse.ui.edit.text.goto.lineStart",1380320976661
+executed,command,org.eclipse.ui.workbench.texteditor,3.6.1.r361_v20100714-0800,"org.eclipse.ui.edit.text.select.lineEnd",1380320977067
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.file.save",1380320977883
+executed,command,org.eclipse.ui.workbench.texteditor,3.6.1.r361_v20100714-0800,"org.eclipse.ui.edit.text.select.lineStart",1380320981674
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.file.save",1380320982769
+executed,command,org.eclipse.ui.workbench.texteditor,3.6.1.r361_v20100714-0800,"org.eclipse.ui.edit.text.select.lineEnd",1380320987836
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.copy",1380320988960
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.paste",1380320996241
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.file.save",1380320996922
+executed,command,org.eclipse.jdt.ui,3.6.2.r362_v20110203,"org.eclipse.jdt.ui.edit.text.java.organize.imports",1380321004091
+activated,editor,org.eclipse.jdt.ui,3.6.2.r362_v20110203,"org.eclipse.jdt.ui.CompilationUnitEditor",1380321011111
+error,log,,,"Problems occurred when invoking code from plug-in: ""org.eclipse.jdt.core"".",1380321012041
+error,log,,,"Exception occurred in listener of Java element change notification",1380321012042
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.copy",1380321023586
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.paste",1380321024682
+error,log,,,"Problems occurred when invoking code from plug-in: ""org.eclipse.jdt.core"".",1380321025264
+error,log,,,"Exception occurred in listener of Java element change notification",1380321025265
+error,log,,,"Problems occurred when invoking code from plug-in: ""org.eclipse.jdt.core"".",1380321026074
+error,log,,,"Exception occurred in listener of Java element change notification",1380321026075
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.paste",1380321026232
+error,log,,,"Problems occurred when invoking code from plug-in: ""org.eclipse.jdt.core"".",1380321026827
+error,log,,,"Exception occurred in listener of Java element change notification",1380321026828
+error,log,,,"Problems occurred when invoking code from plug-in: ""org.eclipse.jdt.core"".",1380321027582
+error,log,,,"Exception occurred in listener of Java element change notification",1380321027582
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.paste",1380321027913
+error,log,,,"Problems occurred when invoking code from plug-in: ""org.eclipse.jdt.core"".",1380321028509
+error,log,,,"Exception occurred in listener of Java element change notification",1380321028509
+error,log,,,"Problems occurred when invoking code from plug-in: ""org.eclipse.jdt.core"".",1380321029089
+error,log,,,"Exception occurred in listener of Java element change notification",1380321029090
+error,log,,,"Problems occurred when invoking code from plug-in: ""org.eclipse.jdt.core"".",1380321029142
+error,log,,,"Exception occurred in listener of Java element change notification",1380321029143
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.file.save",1380321029154
+error,log,,,"Problems occurred when invoking code from plug-in: ""org.eclipse.jdt.core"".",1380321030112
+error,log,,,"Exception occurred in listener of Java element change notification",1380321030113
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.selectAll",1380321031381
+executed,command,org.eclipse.jdt.ui,3.6.2.r362_v20110203,"org.eclipse.jdt.ui.edit.text.java.format",1380321032429
+error,log,,,"Problems occurred when invoking code from plug-in: ""org.eclipse.jdt.core"".",1380321032927
+error,log,,,"Exception occurred in listener of Java element change notification",1380321032927
+error,log,,,"Problems occurred when invoking code from plug-in: ""org.eclipse.jdt.core"".",1380321033642
+error,log,,,"Exception occurred in listener of Java element change notification",1380321033643
+executed,command,org.eclipse.jdt.ui,3.6.2.r362_v20110203,"org.eclipse.jdt.ui.edit.text.java.organize.imports",1380321033672
+error,log,,,"Problems occurred when invoking code from plug-in: ""org.eclipse.jdt.core"".",1380321034174
+error,log,,,"Exception occurred in listener of Java element change notification",1380321034175
+error,log,,,"Problems occurred when invoking code from plug-in: ""org.eclipse.jdt.core"".",1380321035150
+error,log,,,"Exception occurred in listener of Java element change notification",1380321035150
+error,log,,,"Problems occurred when invoking code from plug-in: ""org.eclipse.jdt.core"".",1380321035214
+error,log,,,"Exception occurred in listener of Java element change notification",1380321035215
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.file.save",1380321035239
+error,log,,,"Problems occurred when invoking code from plug-in: ""org.eclipse.jdt.core"".",1380321036177
+error,log,,,"Exception occurred in listener of Java element change notification",1380321036177
+error,log,,,"Problems occurred when invoking code from plug-in: ""org.eclipse.jdt.core"".",1380321046917
+error,log,,,"Exception occurred in listener of Java element change notification",1380321046918
+error,log,,,"Problems occurred when invoking code from plug-in: ""org.eclipse.jdt.core"".",1380321047695
+error,log,,,"Exception occurred in listener of Java element change notification",1380321047695
+executed,command,org.eclipse.ui.workbench.texteditor,3.6.1.r361_v20100714-0800,"org.eclipse.ui.edit.text.goto.lineEnd",1380321048513
+error,log,,,"Problems occurred when invoking code from plug-in: ""org.eclipse.jdt.core"".",1380321048704
+error,log,,,"Exception occurred in listener of Java element change notification",1380321048705
+error,log,,,"Problems occurred when invoking code from plug-in: ""org.eclipse.jdt.core"".",1380321050007
+error,log,,,"Exception occurred in listener of Java element change notification",1380321050007
+error,log,,,"Problems occurred when invoking code from plug-in: ""org.eclipse.jdt.core"".",1380321050716
+error,log,,,"Exception occurred in listener of Java element change notification",1380321050716
+executed,command,org.eclipse.ui.workbench.texteditor,3.6.1.r361_v20100714-0800,"org.eclipse.ui.edit.text.goto.lineEnd",1380321051730
+activated,editor,org.eclipse.jdt.ui,3.6.2.r362_v20110203,"org.eclipse.jdt.ui.CompilationUnitEditor",1380321062005
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1380321074358
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1380321086329
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1380321087783
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1380321114473
+opened,editor,org.eclipse.jdt.ui,3.6.2.r362_v20110203,"org.eclipse.jdt.ui.CompilationUnitEditor",1380321118393
+activated,editor,org.eclipse.jdt.ui,3.6.2.r362_v20110203,"org.eclipse.jdt.ui.CompilationUnitEditor",1380321118466
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.selectAll",1380321176492
+executed,command,org.eclipse.jdt.ui,3.6.2.r362_v20110203,"org.eclipse.jdt.ui.edit.text.java.format",1380321177696
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.file.save",1380321178581
+activated,editor,org.eclipse.jdt.ui,3.6.2.r362_v20110203,"org.eclipse.jdt.ui.CompilationUnitEditor",1380321188419
+error,log,,,"Problems occurred when invoking code from plug-in: ""org.eclipse.jdt.core"".",1380321189311
+error,log,,,"Exception occurred in listener of Java element change notification",1380321189312
+error,log,,,"Problems occurred when invoking code from plug-in: ""org.eclipse.jdt.core"".",1380321190064
+error,log,,,"Exception occurred in listener of Java element change notification",1380321190065
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.file.save",1380321190074
+error,log,,,"Problems occurred when invoking code from plug-in: ""org.eclipse.jdt.core"".",1380321190835
+error,log,,,"Exception occurred in listener of Java element change notification",1380321190835
+activated,editor,org.eclipse.jdt.ui,3.6.2.r362_v20110203,"org.eclipse.jdt.ui.CompilationUnitEditor",1380321191798
+activated,editor,org.eclipse.jdt.ui,3.6.2.r362_v20110203,"org.eclipse.jdt.ui.CompilationUnitEditor",1380321193522
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1380321206234
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1380321229699
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1380321231354
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1380321232369
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1380321305227
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1380321311613
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1380321325060
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1380321376529
+activated,editor,org.eclipse.jdt.ui,3.6.2.r362_v20110203,"org.eclipse.jdt.ui.CompilationUnitEditor",1380321387151
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.text.contentAssist.proposals",1380321467422
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.file.save",1380321473607
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.text.contentAssist.proposals",1380321481217
+executed,command,org.eclipse.ui.workbench.texteditor,3.6.1.r361_v20100714-0800,"org.eclipse.ui.edit.text.goto.lineEnd",1380321504196
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.text.contentAssist.proposals",1380321506792
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.file.save",1380321512071
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.text.contentAssist.proposals",1380321518807
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.file.save",1380321519705
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.text.contentAssist.proposals",1380321525926
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.text.contentAssist.proposals",1380321534750
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.file.save",1380321536533
+executed,command,org.eclipse.ui.workbench.texteditor,3.6.1.r361_v20100714-0800,"org.eclipse.ui.edit.text.goto.lineEnd",1380321536762
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.file.save",1380321538562
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1380321568746
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1380321574146
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1380321574548
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1380321575609
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1380321576204
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1380321583546
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.text.contentAssist.proposals",1380321584817
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1380321592787
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1380321632172
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.text.contentAssist.proposals",1380321633775
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.file.save",1380321637882
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.file.save",1380321640619
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.copy",1380321662765
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.paste",1380321663495
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.copy",1380321668045
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.paste",1380321669395
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.file.save",1380321670177
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.cut",1380321733396
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.paste",1380321739669
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.file.save",1380321741161
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.copy",1380321756006
+executed,command,org.eclipse.ui.workbench.texteditor,3.6.1.r361_v20100714-0800,"org.eclipse.ui.edit.text.goto.lineEnd",1380321762129
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.paste",1380321764411
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.copy",1380321766546
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.paste",1380321767617
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.file.save",1380321768288
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.copy",1380321771102
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.paste",1380321772747
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.file.save",1380321773741
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.copy",1380321779337
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.text.contentAssist.proposals",1380321785456
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.text.contentAssist.proposals",1380321791358
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.file.save",1380321792683
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.file.save",1380321798021
+activated,view,org.eclipse.ui.console,3.5.0.v20100526,"org.eclipse.ui.console.ConsoleView",1380321802845
+activated,editor,org.eclipse.jdt.ui,3.6.2.r362_v20110203,"org.eclipse.jdt.ui.CompilationUnitEditor",1380321804488
+activated,view,org.eclipse.ui.console,3.5.0.v20100526,"org.eclipse.ui.console.ConsoleView",1380321812028
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1380321812278
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1380321813598
+opened,editor,org.eclipse.ui.browser,3.3.1.r36_20101216,"org.eclipse.ui.browser.editor",1380321813671
+activated,editor,org.eclipse.ui.browser,3.3.1.r36_20101216,"org.eclipse.ui.browser.editor",1380321813703
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1380321815576
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1380321822096
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1380321822469
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1380321923918
+activated,editor,org.eclipse.jdt.ui,3.6.2.r362_v20110203,"org.eclipse.jdt.ui.CompilationUnitEditor",1380321925875
+activated,editor,org.eclipse.jdt.ui,3.6.2.r362_v20110203,"org.eclipse.jdt.ui.CompilationUnitEditor",1380321928667
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1380321944678
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1380321986660
+executed,command,,,"AUTOGEN:::org.eclipse.jdt.debug.CompilationUnitEditor.BreakpointRulerActions/org.eclipse.jdt.debug.ui.actions.ManageBreakpointRulerAction",1380322001147
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1380322011036
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1380322024008
+activated,view,org.eclipse.ui.console,3.5.0.v20100526,"org.eclipse.ui.console.ConsoleView",1380322032720
+activated,editor,org.eclipse.jdt.ui,3.6.2.r362_v20110203,"org.eclipse.jdt.ui.CompilationUnitEditor",1380322034931
+activated,view,org.eclipse.ui.console,3.5.0.v20100526,"org.eclipse.ui.console.ConsoleView",1380322037784
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1380322038618
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1380322042095
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1380322043245
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1380322053408
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1380322053419
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1380322057944
+activated,perspective,org.eclipse.debug.ui,3.6.3.v20101201_r362,"org.eclipse.debug.ui.DebugPerspective",1380322058064
+activated,editor,org.eclipse.jdt.ui,3.6.2.r362_v20110203,"org.eclipse.jdt.ui.CompilationUnitEditor",1380322058701
+executed,command,org.eclipse.jdt.debug.ui,3.5.2.v20100928a_r362,"org.eclipse.jdt.debug.ui.commands.Inspect",1380322087736
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1380322087768
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1380322102766
+executed,command,org.eclipse.debug.ui,3.6.3.v20101201_r362,"org.eclipse.debug.ui.commands.StepOver",1380322103977
+executed,command,org.eclipse.debug.ui,3.6.3.v20101201_r362,"org.eclipse.debug.ui.commands.StepOver",1380322104469
+executed,command,org.eclipse.debug.ui,3.6.3.v20101201_r362,"org.eclipse.debug.ui.commands.StepOver",1380322105979
+executed,command,org.eclipse.debug.ui,3.6.3.v20101201_r362,"org.eclipse.debug.ui.commands.StepOver",1380322106436
+executed,command,org.eclipse.debug.ui,3.6.3.v20101201_r362,"org.eclipse.debug.ui.commands.StepOver",1380322106921
+executed,command,org.eclipse.debug.ui,3.6.3.v20101201_r362,"org.eclipse.debug.ui.commands.StepOver",1380322114624
+executed,command,org.eclipse.debug.ui,3.6.3.v20101201_r362,"org.eclipse.debug.ui.commands.StepOver",1380322115027
+executed,command,org.eclipse.debug.ui,3.6.3.v20101201_r362,"org.eclipse.debug.ui.commands.StepOver",1380322115410
+executed,command,org.eclipse.debug.ui,3.6.3.v20101201_r362,"org.eclipse.debug.ui.commands.StepOver",1380322115826
+executed,command,org.eclipse.debug.ui,3.6.3.v20101201_r362,"org.eclipse.debug.ui.commands.StepOver",1380322116098
+executed,command,org.eclipse.debug.ui,3.6.3.v20101201_r362,"org.eclipse.debug.ui.commands.StepOver",1380322116351
+executed,command,org.eclipse.debug.ui,3.6.3.v20101201_r362,"org.eclipse.debug.ui.commands.StepOver",1380322116566
+executed,command,org.eclipse.debug.ui,3.6.3.v20101201_r362,"org.eclipse.debug.ui.commands.StepOver",1380322116793
+executed,command,org.eclipse.debug.ui,3.6.3.v20101201_r362,"org.eclipse.debug.ui.commands.StepOver",1380322116991
+executed,command,org.eclipse.debug.ui,3.6.3.v20101201_r362,"org.eclipse.debug.ui.commands.StepOver",1380322117217
+executed,command,org.eclipse.debug.ui,3.6.3.v20101201_r362,"org.eclipse.debug.ui.commands.StepOver",1380322117582
+executed,command,org.eclipse.debug.ui,3.6.3.v20101201_r362,"org.eclipse.debug.ui.commands.StepOver",1380322117866
+executed,command,org.eclipse.debug.ui,3.6.3.v20101201_r362,"org.eclipse.debug.ui.commands.StepOver",1380322118080
+executed,command,org.eclipse.debug.ui,3.6.3.v20101201_r362,"org.eclipse.debug.ui.commands.StepOver",1380322118315
+executed,command,org.eclipse.debug.ui,3.6.3.v20101201_r362,"org.eclipse.debug.ui.commands.StepOver",1380322118577
+executed,command,org.eclipse.debug.ui,3.6.3.v20101201_r362,"org.eclipse.debug.ui.commands.StepOver",1380322118841
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1380322123779
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1380322131697

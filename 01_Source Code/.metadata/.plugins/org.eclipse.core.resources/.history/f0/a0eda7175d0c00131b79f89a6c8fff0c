@@ -1,0 +1,183 @@
+package com.eyaro.morphology;
+
+import java.io.File;
+import java.io.IOException;
+import java.util.ArrayList;
+import java.util.Hashtable;
+
+import jxl.Sheet;
+import jxl.Workbook;
+import jxl.read.biff.BiffException;
+
+import com.eyaro.morphology.bean.Word;
+import com.eyaro.morphology.bean.mo3gam.Mo3gamName;
+import com.eyaro.morphology.bean.moshtak.MoshtakName;
+import com.eyaro.morphology.common.Constants;
+import com.eyaro.morphology.util.NamesMoshtakaPrefixSuffix;
+import com.eyaro.morphology.util.ReadExcel;
+import com.eyaro.morphology.util.StartPrefixEndSuffix;
+
+public class Analyzer {
+	
+	public static ArrayList<Word> analyze (Word word, String workingDirectory)
+	{
+		//ArrayList<Word> results = new ArrayList<Word>();
+		
+		// 1. Disassemble the word into variations of words in order to reach to the roots
+		StartPrefixEndSuffix startPrefixEndSuffix = StartPrefixEndSuffix.getInstance(workingDirectory);
+		ArrayList<Word> variations = release(word, startPrefixEndSuffix);
+		
+		ReadExcel excel = ReadExcel.getInstance(workingDirectory);
+		String inputFile = workingDirectory + Constants.FILE_PREFIX_SUFFIX;
+		File inputWorkbook = new File(inputFile);
+		Workbook w;
+		try {
+			w = Workbook.getWorkbook(inputWorkbook);
+			// Get the first sheet
+			Sheet sheet = w.getSheet(0);
+			Hashtable<String, Hashtable<String, ArrayList<String>>> htPrefixSuffix = excel.readPrefixSuffix(sheet);
+			ArrayList<Word> filteredNames = filter(variations, htPrefixSuffix);
+			return filteredNames;
+		} catch (BiffException e) {
+			e.printStackTrace();
+		} catch (IOException e) {
+			// TODO Auto-generated catch block
+			e.printStackTrace();
+		} 
+		
+		return null;
+		
+	}
+	public static ArrayList<Mo3gamName> searchInMo3gamNames(ArrayList<Word> filteredNames,
+			Hashtable<String, ArrayList<Mo3gamName>> htMo3gamNames) {
+
+		ArrayList<Mo3gamName> mo3gamNames = new ArrayList<Mo3gamName>();
+		
+		for(Word w : filteredNames)
+		{
+			String name = w.getWord().trim();
+			if(htMo3gamNames.containsKey(name))
+			{
+				ArrayList<Mo3gamName> names = htMo3gamNames.get(name);
+				mo3gamNames.addAll(names);
+			}
+		}
+		return mo3gamNames;
+	}
+	public static ArrayList<MoshtakName> searchInMoshtakNames(ArrayList<Word> filteredNames, Workbook workbook, NamesMoshtakaPrefixSuffix ps)
+	{
+		
+		ArrayList<MoshtakName> moshtakaNames = new ArrayList<MoshtakName>();
+		for(Word w : filteredNames)
+		{
+			
+			for(String wazn : w.getWazn())
+			{
+				Sheet[] sheets = workbook.getSheets();
+				for (int i = 0; i < 12 && i != Constants.EXCEPTION_1; i++) 
+				{
+					Sheet s = sheets[i];
+					String sheetName = s.getName();
+					ArrayList<Integer> MARFOO3_COLS = getColNums(s, Constants.NAME_MOSTAKA_MARFOO3);
+				}
+			}
+		}
+		return moshtakaNames;
+	}
+	private ArrayList<Integer> getColNums(Sheet sheet, String target) 
+	{
+		ArrayList<Integer> cols = new ArrayList<Integer>();
+		for(int col = 0;col<sheet.getColumns();col++)
+		{
+			if(target.equals(sheet.getCell(col, 1)))
+			{
+				cols.add(col);
+			}
+		}
+		return cols;
+	}
+	private static ArrayList<Word> release(Word word, StartPrefixEndSuffix startPrefixEndSuffix) 
+	{
+		ArrayList<Word> variations = new ArrayList<Word>();
+		String wordString = word.getWord();
+		// 1. Add the main word.
+		variations.add(word);
+		// 2. Check Prefixes
+		String startPrefix = Character.toString(wordString.charAt(0));
+		ArrayList<String> possiblePrefix = new ArrayList<String>();
+		if (startPrefixEndSuffix.getStartPrefix().containsKey(startPrefix)) 
+		{
+			String prefix = "";
+			int countStart = 0;
+			for (String ch : word.getChars()) 
+			{
+				prefix += ch;
+				if (prefix.length() > startPrefixEndSuffix.getStartPrefix().get(startPrefix) || prefix.length() >= word.getChars().size()) {
+					break;
+				}
+
+				variations.add(new Word(wordString.substring(countStart + 1), prefix, "0"));
+				
+				possiblePrefix.add(prefix);
+				countStart++;
+			}
+		}
+
+		// 3. Check Suffixes 
+
+		String endSuffix = Character.toString(wordString.charAt(wordString.length() - 1));
+		
+		if (startPrefixEndSuffix.getEndSuffix().containsKey(endSuffix)) 
+		{
+			String suffix = "";
+			ArrayList<String> revChars = word.getReverseChars();
+			int countEnd = revChars.size() - 1;
+			for (String revChar : revChars) 
+			{
+
+				suffix = revChar + suffix;
+				if (suffix.length() > startPrefixEndSuffix.getEndSuffix().get(endSuffix) || suffix.length() >= word.getChars().size()) 
+				{
+					break;
+				}
+				variations.add(new Word(wordString.substring(0, countEnd),"0", suffix));
+				for (String pref : possiblePrefix) 
+				{
+					if(pref.length() + suffix.length() >= wordString.length())
+						break;
+					
+					String newWord = wordString.substring(pref.length(), wordString.length()-suffix.length());
+					variations.add(new Word(newWord, pref, suffix));
+				}
+				countEnd--;
+			}
+		}
+		return variations;
+	}
+	
+	private static ArrayList<Word> filter(ArrayList<Word> variations, Hashtable<String, Hashtable<String, ArrayList<String>>> htPrefixSuffix) 
+	{
+		ArrayList<Word> results = new ArrayList<Word>();
+		for(Word w : variations)
+		{
+			if(htPrefixSuffix.containsKey(w.getPrefix()))
+			{
+				Hashtable<String, ArrayList<String>> ps = htPrefixSuffix.get(w.getPrefix());
+				
+				for(String p : ps.keySet())
+				{
+					ArrayList<String> suffixes = ps.get(p);
+					for(String s : suffixes)
+					{
+						String s2 = s.replaceAll("[^\\p{L}\\p{N}]", "");
+						if(w.getSuffix().trim().equals(s2.trim()))
+						{
+							results.add(new Word(w.getWord(),p, s, w.getWazn()));
+						}
+					}
+				}
+			}
+		}
+		return results;
+	}
+}

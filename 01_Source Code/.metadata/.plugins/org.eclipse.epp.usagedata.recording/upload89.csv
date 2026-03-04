@@ -1,0 +1,251 @@
+what,kind,bundleId,bundleVersion,description,time
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1380317766526
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1380317768494
+activated,view,org.eclipse.ui.console,3.5.0.v20100526,"org.eclipse.ui.console.ConsoleView",1380317770206
+error,log,,,"Several ports (8005, 8080, 8009) required by Tomcat v6.0 Server at localhost are already in use. The server may already be running in another process, or a system process may be using the port. To start this server you will need to stop the other process or change the port number(s).",1380317770732
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1380317770746
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1380317772510
+activated,view,org.eclipse.wst.server.ui,1.1.209.v20111005_1716,"org.eclipse.wst.server.ui.ServersView",1380317773555
+activated,view,org.eclipse.ui.console,3.5.0.v20100526,"org.eclipse.ui.console.ConsoleView",1380317774998
+activated,view,org.eclipse.wst.server.ui,1.1.209.v20111005_1716,"org.eclipse.wst.server.ui.ServersView",1380317778873
+activated,view,org.eclipse.ui.console,3.5.0.v20100526,"org.eclipse.ui.console.ConsoleView",1380317779668
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1380317780311
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1380317781127
+activated,view,org.eclipse.wst.server.ui,1.1.209.v20111005_1716,"org.eclipse.wst.server.ui.ServersView",1380317781134
+activated,editor,org.eclipse.jdt.ui,3.6.2.r362_v20110203,"org.eclipse.jdt.ui.CompilationUnitEditor",1380317795085
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1380317796425
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1380317798464
+activated,view,org.eclipse.ui.console,3.5.0.v20100526,"org.eclipse.ui.console.ConsoleView",1380317800294
+activated,view,org.eclipse.wst.server.ui,1.1.209.v20111005_1716,"org.eclipse.wst.server.ui.ServersView",1380317801480
+activated,view,org.eclipse.ui.console,3.5.0.v20100526,"org.eclipse.ui.console.ConsoleView",1380317804383
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1380317804632
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1380317805691
+activated,view,org.eclipse.wst.server.ui,1.1.209.v20111005_1716,"org.eclipse.wst.server.ui.ServersView",1380317805695
+activated,view,org.eclipse.debug.ui,3.6.3.v20101201_r362,"org.eclipse.debug.ui.DebugView",1380317814790
+activated,editor,org.eclipse.jdt.ui,3.6.2.r362_v20110203,"org.eclipse.jdt.ui.CompilationUnitEditor",1380317816281
+executed,command,org.eclipse.debug.ui,3.6.3.v20101201_r362,"org.eclipse.debug.ui.commands.StepOver",1380317829511
+executed,command,org.eclipse.ui.workbench.texteditor,3.6.1.r361_v20100714-0800,"org.eclipse.ui.edit.text.select.lineStart",1380317891378
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.cut",1380317892004
+error,log,,,"Problems occurred when invoking code from plug-in: ""org.eclipse.jdt.core"".",1380317892580
+error,log,,,"Exception occurred in listener of Java element change notification",1380317892581
+error,log,,,"Problems occurred when invoking code from plug-in: ""org.eclipse.jdt.core"".",1380317893324
+error,log,,,"Exception occurred in listener of Java element change notification",1380317893324
+activated,view,org.eclipse.ui.console,3.5.0.v20100526,"org.eclipse.ui.console.ConsoleView",1380317893785
+activated,view,org.eclipse.wst.server.ui,1.1.209.v20111005_1716,"org.eclipse.wst.server.ui.ServersView",1380317895272
+activated,editor,org.eclipse.jdt.ui,3.6.2.r362_v20110203,"org.eclipse.jdt.ui.CompilationUnitEditor",1380317895817
+executed,command,org.eclipse.ui.workbench.texteditor,3.6.1.r361_v20100714-0800,"org.eclipse.ui.edit.text.select.lineEnd",1380317897781
+executed,command,org.eclipse.ui.workbench.texteditor,3.6.1.r361_v20100714-0800,"org.eclipse.ui.edit.text.select.lineStart",1380317898464
+error,log,,,"Problems occurred when invoking code from plug-in: ""org.eclipse.jdt.core"".",1380317899598
+error,log,,,"Exception occurred in listener of Java element change notification",1380317899599
+error,log,,,"Problems occurred when invoking code from plug-in: ""org.eclipse.jdt.core"".",1380317900334
+error,log,,,"Exception occurred in listener of Java element change notification",1380317900335
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.paste",1380317901294
+error,log,,,"Problems occurred when invoking code from plug-in: ""org.eclipse.jdt.core"".",1380317901846
+error,log,,,"Exception occurred in listener of Java element change notification",1380317901847
+error,log,,,"Problems occurred when invoking code from plug-in: ""org.eclipse.jdt.core"".",1380317901848
+error,log,,,"Exception occurred in listener of Java element change notification",1380317901848
+error,log,,,"Problems occurred when invoking code from plug-in: ""org.eclipse.jdt.core"".",1380317902719
+error,log,,,"Exception occurred in listener of Java element change notification",1380317902719
+error,log,,,"Problems occurred when invoking code from plug-in: ""org.eclipse.jdt.core"".",1380317903312
+error,log,,,"Exception occurred in listener of Java element change notification",1380317903313
+error,log,,,"Problems occurred when invoking code from plug-in: ""org.eclipse.jdt.core"".",1380317903855
+error,log,,,"Exception occurred in listener of Java element change notification",1380317903863
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.cut",1380317905219
+error,log,,,"Problems occurred when invoking code from plug-in: ""org.eclipse.jdt.core"".",1380317905761
+error,log,,,"Exception occurred in listener of Java element change notification",1380317905762
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.paste",1380317906130
+error,log,,,"Problems occurred when invoking code from plug-in: ""org.eclipse.jdt.core"".",1380317906875
+error,log,,,"Exception occurred in listener of Java element change notification",1380317906876
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.copy",1380317908138
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.paste",1380317908860
+error,log,,,"Problems occurred when invoking code from plug-in: ""org.eclipse.jdt.core"".",1380317909400
+error,log,,,"Exception occurred in listener of Java element change notification",1380317909401
+error,log,,,"Problems occurred when invoking code from plug-in: ""org.eclipse.jdt.core"".",1380317909442
+error,log,,,"Exception occurred in listener of Java element change notification",1380317909443
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.file.save",1380317909453
+error,log,,,"Problems occurred when invoking code from plug-in: ""org.eclipse.jdt.core"".",1380317910412
+error,log,,,"Exception occurred in listener of Java element change notification",1380317910412
+error,log,,,"Problems occurred when invoking code from plug-in: ""org.eclipse.jdt.core"".",1380317917422
+error,log,,,"Exception occurred in listener of Java element change notification",1380317917422
+error,log,,,"Problems occurred when invoking code from plug-in: ""org.eclipse.jdt.core"".",1380317917458
+error,log,,,"Exception occurred in listener of Java element change notification",1380317917460
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.file.save",1380317917485
+error,log,,,"Problems occurred when invoking code from plug-in: ""org.eclipse.jdt.core"".",1380317918433
+error,log,,,"Exception occurred in listener of Java element change notification",1380317918434
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.copy",1380317918453
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.paste",1380317922912
+error,log,,,"Problems occurred when invoking code from plug-in: ""org.eclipse.jdt.core"".",1380317923452
+error,log,,,"Exception occurred in listener of Java element change notification",1380317923453
+executed,command,org.eclipse.ui.workbench.texteditor,3.6.1.r361_v20100714-0800,"org.eclipse.ui.edit.text.select.lineEnd",1380317923600
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.cut",1380317924861
+error,log,,,"Problems occurred when invoking code from plug-in: ""org.eclipse.jdt.core"".",1380317925416
+error,log,,,"Exception occurred in listener of Java element change notification",1380317925417
+error,log,,,"Problems occurred when invoking code from plug-in: ""org.eclipse.jdt.core"".",1380317925981
+error,log,,,"Exception occurred in listener of Java element change notification",1380317925982
+error,log,,,"Problems occurred when invoking code from plug-in: ""org.eclipse.jdt.core"".",1380317926030
+error,log,,,"Exception occurred in listener of Java element change notification",1380317926086
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.file.save",1380317926094
+executed,command,org.eclipse.ui.workbench.texteditor,3.6.1.r361_v20100714-0800,"org.eclipse.ui.edit.text.goto.lineEnd",1380317926515
+error,log,,,"Problems occurred when invoking code from plug-in: ""org.eclipse.jdt.core"".",1380317926993
+error,log,,,"Exception occurred in listener of Java element change notification",1380317926994
+error,log,,,"Problems occurred when invoking code from plug-in: ""org.eclipse.jdt.core"".",1380317929027
+error,log,,,"Exception occurred in listener of Java element change notification",1380317929027
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.paste",1380317930011
+error,log,,,"Problems occurred when invoking code from plug-in: ""org.eclipse.jdt.core"".",1380317930538
+error,log,,,"Exception occurred in listener of Java element change notification",1380317930538
+executed,command,org.eclipse.ui.workbench.texteditor,3.6.1.r361_v20100714-0800,"org.eclipse.ui.edit.text.goto.lineStart",1380317931882
+executed,command,org.eclipse.ui.workbench.texteditor,3.6.1.r361_v20100714-0800,"org.eclipse.ui.edit.text.select.lineEnd",1380317932511
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.copy",1380317933028
+executed,command,org.eclipse.ui.workbench.texteditor,3.6.1.r361_v20100714-0800,"org.eclipse.ui.edit.text.goto.lineStart",1380317934386
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.paste",1380317934667
+error,log,,,"Problems occurred when invoking code from plug-in: ""org.eclipse.jdt.core"".",1380317935246
+error,log,,,"Exception occurred in listener of Java element change notification",1380317935247
+executed,command,org.eclipse.ui.workbench.texteditor,3.6.1.r361_v20100714-0800,"org.eclipse.ui.edit.text.select.lineEnd",1380317935548
+error,log,,,"Problems occurred when invoking code from plug-in: ""org.eclipse.jdt.core"".",1380317936048
+error,log,,,"Exception occurred in listener of Java element change notification",1380317936048
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.cut",1380317936460
+error,log,,,"Problems occurred when invoking code from plug-in: ""org.eclipse.jdt.core"".",1380317937007
+error,log,,,"Exception occurred in listener of Java element change notification",1380317937008
+error,log,,,"Problems occurred when invoking code from plug-in: ""org.eclipse.jdt.core"".",1380317937557
+error,log,,,"Exception occurred in listener of Java element change notification",1380317937558
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.paste",1380317940597
+error,log,,,"Problems occurred when invoking code from plug-in: ""org.eclipse.jdt.core"".",1380317941142
+error,log,,,"Exception occurred in listener of Java element change notification",1380317941142
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.undo",1380317941988
+error,log,,,"Problems occurred when invoking code from plug-in: ""org.eclipse.jdt.core"".",1380317942498
+error,log,,,"Exception occurred in listener of Java element change notification",1380317942499
+error,log,,,"Problems occurred when invoking code from plug-in: ""org.eclipse.jdt.core"".",1380317943065
+error,log,,,"Exception occurred in listener of Java element change notification",1380317943066
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.paste",1380317945685
+error,log,,,"Problems occurred when invoking code from plug-in: ""org.eclipse.jdt.core"".",1380317946289
+error,log,,,"Exception occurred in listener of Java element change notification",1380317946289
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.undo",1380317946391
+error,log,,,"Problems occurred when invoking code from plug-in: ""org.eclipse.jdt.core"".",1380317946886
+error,log,,,"Exception occurred in listener of Java element change notification",1380317946887
+error,log,,,"Problems occurred when invoking code from plug-in: ""org.eclipse.jdt.core"".",1380317947574
+error,log,,,"Exception occurred in listener of Java element change notification",1380317947575
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.paste",1380317947809
+error,log,,,"Problems occurred when invoking code from plug-in: ""org.eclipse.jdt.core"".",1380317948364
+error,log,,,"Exception occurred in listener of Java element change notification",1380317948364
+error,log,,,"Problems occurred when invoking code from plug-in: ""org.eclipse.jdt.core"".",1380317949083
+error,log,,,"Exception occurred in listener of Java element change notification",1380317949083
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.cut",1380317950837
+error,log,,,"Problems occurred when invoking code from plug-in: ""org.eclipse.jdt.core"".",1380317951375
+error,log,,,"Exception occurred in listener of Java element change notification",1380317951376
+error,log,,,"Problems occurred when invoking code from plug-in: ""org.eclipse.jdt.core"".",1380317952094
+error,log,,,"Exception occurred in listener of Java element change notification",1380317952095
+executed,command,org.eclipse.ui.workbench.texteditor,3.6.1.r361_v20100714-0800,"org.eclipse.ui.edit.text.select.lineEnd",1380317952482
+error,log,,,"Problems occurred when invoking code from plug-in: ""org.eclipse.jdt.core"".",1380317953607
+error,log,,,"Exception occurred in listener of Java element change notification",1380317953607
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.paste",1380317959927
+error,log,,,"Problems occurred when invoking code from plug-in: ""org.eclipse.jdt.core"".",1380317960459
+error,log,,,"Exception occurred in listener of Java element change notification",1380317960459
+error,log,,,"Problems occurred when invoking code from plug-in: ""org.eclipse.jdt.core"".",1380317961132
+error,log,,,"Exception occurred in listener of Java element change notification",1380317961132
+error,log,,,"Problems occurred when invoking code from plug-in: ""org.eclipse.jdt.core"".",1380317962873
+error,log,,,"Exception occurred in listener of Java element change notification",1380317962873
+error,log,,,"Problems occurred when invoking code from plug-in: ""org.eclipse.jdt.core"".",1380317963641
+error,log,,,"Exception occurred in listener of Java element change notification",1380317963641
+error,log,,,"Problems occurred when invoking code from plug-in: ""org.eclipse.jdt.core"".",1380317964977
+error,log,,,"Exception occurred in listener of Java element change notification",1380317964978
+error,log,,,"Problems occurred when invoking code from plug-in: ""org.eclipse.jdt.core"".",1380317965652
+error,log,,,"Exception occurred in listener of Java element change notification",1380317965652
+error,log,,,"Problems occurred when invoking code from plug-in: ""org.eclipse.jdt.core"".",1380317966187
+error,log,,,"Exception occurred in listener of Java element change notification",1380317966188
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.file.save",1380317966197
+error,log,,,"Problems occurred when invoking code from plug-in: ""org.eclipse.jdt.core"".",1380317967161
+error,log,,,"Exception occurred in listener of Java element change notification",1380317967162
+activated,view,org.eclipse.ui.console,3.5.0.v20100526,"org.eclipse.ui.console.ConsoleView",1380317971415
+activated,view,org.eclipse.wst.server.ui,1.1.209.v20111005_1716,"org.eclipse.wst.server.ui.ServersView",1380317974398
+activated,view,org.eclipse.ui.console,3.5.0.v20100526,"org.eclipse.ui.console.ConsoleView",1380317975224
+activated,view,org.eclipse.wst.server.ui,1.1.209.v20111005_1716,"org.eclipse.wst.server.ui.ServersView",1380317976656
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1380317977203
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1380318008007
+activated,editor,org.eclipse.jdt.ui,3.6.2.r362_v20110203,"org.eclipse.jdt.ui.CompilationUnitEditor",1380318010780
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.copy",1380318018702
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.paste",1380318019903
+error,log,,,"Problems occurred when invoking code from plug-in: ""org.eclipse.jdt.core"".",1380318020457
+error,log,,,"Exception occurred in listener of Java element change notification",1380318020458
+error,log,,,"Problems occurred when invoking code from plug-in: ""org.eclipse.jdt.core"".",1380318021192
+error,log,,,"Exception occurred in listener of Java element change notification",1380318021193
+error,log,,,"Problems occurred when invoking code from plug-in: ""org.eclipse.jdt.core"".",1380318021230
+error,log,,,"Exception occurred in listener of Java element change notification",1380318021231
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.file.save",1380318021246
+error,log,,,"Problems occurred when invoking code from plug-in: ""org.eclipse.jdt.core"".",1380318022201
+error,log,,,"Exception occurred in listener of Java element change notification",1380318022202
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1380318025432
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1380318025992
+activated,view,org.eclipse.ui.console,3.5.0.v20100526,"org.eclipse.ui.console.ConsoleView",1380318026024
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1380318027811
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1380318040149
+activated,editor,org.eclipse.jdt.ui,3.6.2.r362_v20110203,"org.eclipse.jdt.ui.CompilationUnitEditor",1380318042803
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.copy",1380318053528
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.paste",1380318054394
+error,log,,,"Problems occurred when invoking code from plug-in: ""org.eclipse.jdt.core"".",1380318054959
+error,log,,,"Exception occurred in listener of Java element change notification",1380318054959
+error,log,,,"Problems occurred when invoking code from plug-in: ""org.eclipse.jdt.core"".",1380318055729
+error,log,,,"Exception occurred in listener of Java element change notification",1380318055729
+error,log,,,"Problems occurred when invoking code from plug-in: ""org.eclipse.jdt.core"".",1380318055768
+error,log,,,"Exception occurred in listener of Java element change notification",1380318055769
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.file.save",1380318055778
+error,log,,,"Problems occurred when invoking code from plug-in: ""org.eclipse.jdt.core"".",1380318056823
+error,log,,,"Exception occurred in listener of Java element change notification",1380318056824
+activated,view,org.eclipse.ui.console,3.5.0.v20100526,"org.eclipse.ui.console.ConsoleView",1380318058015
+activated,view,org.eclipse.wst.server.ui,1.1.209.v20111005_1716,"org.eclipse.wst.server.ui.ServersView",1380318059738
+activated,view,org.eclipse.ui.console,3.5.0.v20100526,"org.eclipse.ui.console.ConsoleView",1380318062790
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1380318063147
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1380318064254
+activated,view,org.eclipse.wst.server.ui,1.1.209.v20111005_1716,"org.eclipse.wst.server.ui.ServersView",1380318064259
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1380318103687
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1380318152268
+activated,editor,org.eclipse.jdt.ui,3.6.2.r362_v20110203,"org.eclipse.jdt.ui.CompilationUnitEditor",1380318152670
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1380318153918
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1380318210324
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1380318214679
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1380318252489
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1380318253146
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1380318265899
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1380318266976
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1380318268200
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1380318268734
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1380318288651
+activated,editor,org.eclipse.jdt.ui,3.6.2.r362_v20110203,"org.eclipse.jdt.ui.CompilationUnitEditor",1380318290696
+activated,editor,org.eclipse.jdt.ui,3.6.2.r362_v20110203,"org.eclipse.jdt.ui.CompilationUnitEditor",1380318291521
+closed,editor,org.eclipse.jdt.ui,3.6.2.r362_v20110203,"org.eclipse.jdt.ui.CompilationUnitEditor",1380318291523
+activated,editor,org.eclipse.jdt.ui,3.6.2.r362_v20110203,"org.eclipse.jdt.ui.CompilationUnitEditor",1380318292446
+closed,editor,org.eclipse.jdt.ui,3.6.2.r362_v20110203,"org.eclipse.jdt.ui.CompilationUnitEditor",1380318292447
+error,log,,,"Problems occurred when invoking code from plug-in: ""org.eclipse.jdt.core"".",1380318292490
+error,log,,,"Exception occurred in listener of Java element change notification",1380318292490
+activated,view,org.eclipse.wst.server.ui,1.1.209.v20111005_1716,"org.eclipse.wst.server.ui.ServersView",1380318294028
+closed,editor,org.eclipse.jdt.ui,3.6.2.r362_v20110203,"org.eclipse.jdt.ui.CompilationUnitEditor",1380318294028
+activated,perspective,org.eclipse.jdt.ui,3.6.2.r362_v20110203,"org.eclipse.jdt.ui.JavaPerspective",1380318296169
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1380318303076
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1380318306710
+activated,view,org.eclipse.jdt.ui,3.6.2.r362_v20110203,"org.eclipse.jdt.ui.PackageExplorer",1380318307845
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1380318318857
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1380318627062
+activated,view,org.eclipse.jdt.ui,3.6.2.r362_v20110203,"org.eclipse.jdt.ui.PackageExplorer",1380318631371
+error,log,,,"Problems occurred when invoking code from plug-in: ""org.eclipse.jdt.core"".",1380318633578
+error,log,,,"Exception occurred in listener of Java element change notification",1380318633579
+opened,editor,org.eclipse.jdt.ui,3.6.2.r362_v20110203,"org.eclipse.jdt.ui.CompilationUnitEditor",1380318633633
+activated,editor,org.eclipse.jdt.ui,3.6.2.r362_v20110203,"org.eclipse.jdt.ui.CompilationUnitEditor",1380318633711
+error,log,,,"Problems occurred when invoking code from plug-in: ""org.eclipse.jdt.core"".",1380318634123
+error,log,,,"Exception occurred in listener of Java element change notification",1380318634123
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1380318660062
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1380320838334
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.edit.cut",1380320866493
+error,log,,,"Problems occurred when invoking code from plug-in: ""org.eclipse.jdt.core"".",1380320867034
+error,log,,,"Exception occurred in listener of Java element change notification",1380320867034
+error,log,,,"Problems occurred when invoking code from plug-in: ""org.eclipse.jdt.core"".",1380320867707
+error,log,,,"Exception occurred in listener of Java element change notification",1380320867708
+executed,command,org.eclipse.ui.workbench.texteditor,3.6.1.r361_v20100714-0800,"org.eclipse.ui.edit.text.select.lineStart",1380320868037
+error,log,,,"Problems occurred when invoking code from plug-in: ""org.eclipse.jdt.core"".",1380320868998
+error,log,,,"Exception occurred in listener of Java element change notification",1380320868999
+error,log,,,"Problems occurred when invoking code from plug-in: ""org.eclipse.jdt.core"".",1380320869719
+error,log,,,"Exception occurred in listener of Java element change notification",1380320869720
+error,log,,,"Problems occurred when invoking code from plug-in: ""org.eclipse.jdt.core"".",1380320870731
+error,log,,,"Exception occurred in listener of Java element change notification",1380320870732
+error,log,,,"Problems occurred when invoking code from plug-in: ""org.eclipse.jdt.core"".",1380320871188
+error,log,,,"Exception occurred in listener of Java element change notification",1380320871188
+executed,command,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui.file.save",1380320871197
+error,log,,,"Problems occurred when invoking code from plug-in: ""org.eclipse.jdt.core"".",1380320872261

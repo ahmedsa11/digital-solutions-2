@@ -1,0 +1,15 @@
+1385122700776	Delete element
+1385127354165	Rename local variable 'htMoshtakaNames'
+1385127405432	Rename local variable 'moshtakaNames'
+1385127420475	Rename local variable 'names'
+1385127441076	Rename local variable 'mName'
+1385128159011	Rename type 'PastVerb'
+1385128181911	Move compilation unit
+1385128194649	Rename type 'Verb'
+1385140553591	Rename package 'com.eyaro.morphology.bean.verb'
+1385141395821	Rename local variable 'htTasreefVerbsPast'
+1385145808716	Move compilation unit
+1385145940672	Rename local variable 'htTasreefPastVerbs'
+1385148434442	Delete element
+1385148533138	Rename local variable 'htTasreefVerbsPresent'
+1385150198388	Rename local variable 'htTasreefPresentVerbs'
